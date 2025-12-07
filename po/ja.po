@@ -1,27 +1,26 @@
-# Japanese translations for GnuCOBOL package
-# Copyright (C) 2002-2009 Free Software Foundation, Inc.
-# This file is distributed under the same license as the GnuCOBOL package.
-# Keisuke Nishida <knishida@coboler.com>, 2002.
+# Japanese translations for gnucobol package.
+# Copyright (C) 2025 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnucobol package.
+# Automatically generated, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: OpenCOBOL 0.13\n"
+"Project-Id-Version: gnucobol 3.2\n"
 "Report-Msgid-Bugs-To: gnucobol-messages@gnu.org\n"
 "POT-Creation-Date: 2023-07-28 19:20+0200\n"
-"PO-Revision-Date: 2004-08-01 23:55+0900\n"
-"Last-Translator: Keisuke Nishida <knishida@coboler.com>\n"
-"Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
+"PO-Revision-Date: 2023-07-28 19:20+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=EUC-JP\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Poedit-Language: Japanese\n"
 
 #: cobc/cobc.c:116 cobc/codegen.c:2655 cobc/scanner.l:1375
-#, fuzzy, c-format
+#, c-format
 msgid "invalid parameter: %s"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:171 cobc/cobc.c:2392 cobc/cobc.c:2395 cobc/parser.y:895
 #: cobc/reserved.c:4039 libcob/common.c:235 libcob/common.c:1369
@@ -33,9 +32,8 @@ msgid "unknown"
 msgstr ""
 
 #: cobc/cobc.c:905
-#, fuzzy
 msgid "internal compiler error"
-msgstr "±ÊÂ³¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:971 cobc/cobc.c:1058 cobc/cobc.c:1120 cobc/cobc.c:1196
 #: cobc/cobc.c:1236 cobc/cobc.c:1312
@@ -70,9 +68,8 @@ msgid "assuming literal for unquoted '%s'"
 msgstr ""
 
 #: cobc/cobc.c:1587
-#, fuzzy
 msgid " - length exceeds maximum"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/cobc.c:1591
 msgid " - name cannot be empty"
@@ -80,49 +77,49 @@ msgstr ""
 
 #: cobc/cobc.c:1594
 msgid " - name cannot begin with space or hyphen"
-msgstr ""
+msgstr " - åå‰ã‚’ã‚¹ãƒšãƒ¼ã‚¹ã¾ãŸã¯ãƒã‚¤ãƒ•ãƒ³ã§å§‹ã‚ã‚‹ã“ã¨ã¯ã§ãã¾ã›ã‚“"
 
 #: cobc/cobc.c:1597
 msgid " - name cannot begin with 'cob_' or 'COB_'"
-msgstr ""
+msgstr " - åå‰ã‚’ 'cob_' ã¾ãŸã¯ 'COB_' ã§å§‹ã‚ã‚‹ã“ã¨ã¯ã§ãã¾ã›ã‚“"
 
 #: cobc/cobc.c:1600
 msgid " - name duplicates a 'C' keyword"
-msgstr ""
+msgstr " - åå‰ãŒCã®ã‚­ãƒ¼ãƒ¯ãƒ¼ãƒ‰ã¨é‡è¤‡ã—ã¦ã„ã¾ã™"
 
 #: cobc/cobc.c:1603
 msgid " - name cannot contain a directory separator"
-msgstr ""
+msgstr " - åå‰ã«ãƒ‡ã‚£ãƒ¬ã‚¯ãƒˆãƒªåŒºåˆ‡ã‚Šæ–‡å­—ã‚’å«ã‚ã‚‹ã“ã¨ã¯ã§ãã¾ã›ã‚“"
 
 #: cobc/cobc.c:1612
-#, fuzzy, c-format
+#, c-format
 msgid "invalid file base name '%s'%s"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr "ç„¡åŠ¹ãªãƒ•ã‚¡ã‚¤ãƒ«ãƒ™ãƒ¼ã‚¹å '%s'%s"
 
 #: cobc/cobc.c:1616
-#, fuzzy, c-format
+#, c-format
 msgid "invalid ENTRY '%s'%s"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr "ç„¡åŠ¹ãªENTRY '%s'%s"
 
 #: cobc/cobc.c:1619
-#, fuzzy, c-format
+#, c-format
 msgid "invalid PROGRAM-ID '%s'%s"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr "ç„¡åŠ¹ãªPROGRAM-ID '%s'%s"
 
 #: cobc/cobc.c:1751
-#, fuzzy, c-format
+#, c-format
 msgid "file '%s' does not exist"
-msgstr "¥Õ¥¡¥¤¥ë¤¬Â¸ºß¤·¤Þ¤»¤ó"
+msgstr "ãƒ•ã‚¡ã‚¤ãƒ« '%s' ãŒå­˜åœ¨ã—ã¾ã›ã‚“"
 
 #: cobc/cobc.c:1777
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate exception '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr "é‡è¤‡ã—ãŸä¾‹å¤– '%s'"
 
 #: cobc/cobc.c:1825
-#, fuzzy, c-format
+#, c-format
 msgid "invalid exception-name: %s"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr "ç„¡åŠ¹ãªä¾‹å¤–å: %s"
 
 #: cobc/cobc.c:1998 cobc/cobc.c:9211
 msgid "please check environment variables as noted above"
@@ -133,9 +130,9 @@ msgid "error: "
 msgstr ""
 
 #: cobc/cobc.c:2033
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate DEFINE '%s' - ignored"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/cobc.c:2086
 #, c-format
@@ -217,9 +214,8 @@ msgid "executing:"
 msgstr ""
 
 #: cobc/cobc.c:2543
-#, fuzzy
 msgid "to be executed:"
-msgstr "READ ¤òÀè¤Ë¼Â¹Ô¤·¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/cobc.c:2581 cobc/cobc.c:2582 libcob/common.c:7632 libcob/common.c:7633
 #: libcob/common.c:7664 libcob/common.c:7665
@@ -328,13 +324,15 @@ msgstr ""
 
 #: cobc/cobc.c:2816
 #, c-format
-msgid "option requires one of 'ALL', 'FD', 'WS', 'LS', 'RD', 'FD', 'SC', 'LO' - not '%s'"
+msgid ""
+"option requires one of 'ALL', 'FD', 'WS', 'LS', 'RD', 'FD', 'SC', 'LO' - not "
+"'%s'"
 msgstr ""
 
 #: cobc/cobc.c:2846
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an intrinsic function"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/cobc.c:2889 cobc/cobc.c:8507 cobc/cobc.c:8626 cobc/codegen.c:3761
 #: cobc/codegen.c:3864 cobc/codegen.c:5671 cobc/codegen.c:5816
@@ -343,23 +341,21 @@ msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
 #: cobc/typeck.c:9541 cobc/typeck.c:10418 cobc/typeck.c:13395
 #: cobc/typeck.c:13469 cobc/typeck.c:13537 cobc/typeck.c:13825
 #: cobc/typeck.c:13887 libcob/fileio.c:10094 libcob/fileio.c:10105
-#, fuzzy, c-format
+#, c-format
 msgid "call to '%s' with invalid parameter '%s'"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/cobc.c:3300
-#, fuzzy
 msgid "loading standard configuration file 'default.conf'"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:3387
 msgid "the used C compiler is known to not be able to generate assembler code"
 msgstr ""
 
 #: cobc/cobc.c:3469
-#, fuzzy
 msgid "invalid output file name"
-msgstr "ÉÔÅö¤ÊÆþÎÏ¥¹¥È¥ê¡¼¥à¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:3531
 #, c-format
@@ -377,29 +373,27 @@ msgid "warning: assuming '%s' is a DEFINE - did you intend to use -debug?"
 msgstr ""
 
 #: cobc/cobc.c:3661 cobc/cobc.c:3702 cobc/cobc.c:4281
-#, fuzzy, c-format
+#, c-format
 msgid "ignoring nonexistent directory \"%s\""
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/cobc.c:3943 cobc/cobc.c:3968 cobc/cobc.c:3996
-#, fuzzy, c-format
+#, c-format
 msgid "unknown warning option '%s'"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/cobc.c:4063
-#, fuzzy, c-format
+#, c-format
 msgid "%s option requires a listing file"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/cobc.c:4070
 msgid "output to stdout only valid for preprocess"
 msgstr ""
 
 #: cobc/cobc.c:4085
-#, fuzzy
-#| msgid "-MT must be given to specify target file\n"
 msgid "-MT must be given to specify target file"
-msgstr "¥¿¡¼¥²¥Ã¥È¥Õ¥¡¥¤¥ë¤ò -MT ¤Ç»ØÄê¤·¤Æ²¼¤µ¤¤\n"
+msgstr ""
 
 #: cobc/cobc.c:4091
 msgid "all runtime checks are enabled"
@@ -410,9 +404,9 @@ msgid "only one stdin input allowed"
 msgstr ""
 
 #: cobc/cobc.c:4326
-#, fuzzy, c-format
+#, c-format
 msgid "invalid file name parameter (length > %d)"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:4559
 msgid "return status:"
@@ -428,9 +422,9 @@ msgid "nothing for -j to run"
 msgstr ""
 
 #: cobc/cobc.c:4697 cobc/cobc.c:4711
-#, fuzzy, c-format
+#, c-format
 msgid "%s is resolved by environment as: %s"
-msgstr "%s ¤Ï %s ¤Ç¤Ï¸Å¤¤»ÅÍÍ¤Ç¤¹"
+msgstr ""
 
 #: cobc/cobc.c:5175
 msgid "preprocessing:"
@@ -514,20 +508,19 @@ msgid "no input files"
 msgstr ""
 
 #: cobc/cobc.c:9248
-#, fuzzy, c-format
+#, c-format
 msgid "%s option invalid in this combination"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:1040 cobc/codegen.c:4506 cobc/codegen.c:11910
 #: cobc/codegen.c:12467
-#, fuzzy
 msgid "unexpected CONSTANT item"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:2921 cobc/codegen.c:3207 cobc/codegen.c:8866 cobc/tree.c:1419
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected cast type: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:3690 cobc/codegen.c:4455
 #, c-format
@@ -535,24 +528,24 @@ msgid "internal statement stack depth exceeded: %d"
 msgstr ""
 
 #: cobc/codegen.c:3763
-#, fuzzy, c-format
+#, c-format
 msgid "%s is not a field"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:4177 cobc/codegen.c:4279
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected function: %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:5256
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected tree category: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:6108
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected size: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:7894
 #, c-format
@@ -560,29 +553,29 @@ msgid "No ENTRY FOR GO TO '%s'"
 msgstr ""
 
 #: cobc/codegen.c:8283 cobc/codegen.c:8609
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected handler type: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:8887
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected tree type: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/codegen.c:9776
 msgid "Nested OCCURS in report"
 msgstr ""
 
 #: cobc/codeoptim.c:2856
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected optimization value: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.c:164 libcob/common.c:8639 libcob/common.c:8653
 #: libcob/common.c:9136
-#, fuzzy, c-format
+#, c-format
 msgid "invalid value '%s' for configuration tag '%s'"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/config.c:167 libcob/common.c:7915 libcob/common.c:7939
 #, c-format
@@ -604,18 +597,17 @@ msgid "minimum value: %d"
 msgstr ""
 
 #: cobc/config.c:204
-#, fuzzy, c-format
+#, c-format
 msgid "unsupported value '%s' for configuration tag '%s'"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/config.c:319 cobc/pplex.l:1264 libcob/common.c:8554
 msgid "recursive inclusion"
 msgstr ""
 
 #: cobc/config.c:394 libcob/common.c:8606
-#, fuzzy
 msgid "configuration file was included here"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.c:423
 #, c-format
@@ -627,25 +619,25 @@ msgid "missing definitions:"
 msgstr ""
 
 #: cobc/config.c:461
-#, fuzzy, c-format
+#, c-format
 msgid "\tno definition of '%s'"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/config.c:524
-#, fuzzy, c-format
+#, c-format
 msgid "invalid configuration tag '%s'"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.c:537 libcob/common.c:8360 libcob/common.c:8444
 #: libcob/common.c:8472
-#, fuzzy, c-format
+#, c-format
 msgid "unknown configuration tag '%s'"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/config.c:561
-#, fuzzy, c-format
+#, c-format
 msgid "invalid configuration tag '%s' in word-list"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.c:623
 #, c-format
@@ -681,9 +673,8 @@ msgid "maximum literal size in general"
 msgstr ""
 
 #: cobc/config.def:67
-#, fuzzy
 msgid "maximum numeric literal size"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:73
 msgid ""
@@ -700,7 +691,9 @@ msgid "default reference-format, may be one of: "
 msgstr ""
 
 #: cobc/config.def:86
-msgid "binary byte size - defines the allocated bytes according to PIC, may be one of: 2-4-8, 1-2-4-8, 1--8"
+msgid ""
+"binary byte size - defines the allocated bytes according to PIC, may be one "
+"of: 2-4-8, 1-2-4-8, 1--8"
 msgstr ""
 
 #: cobc/config.def:89
@@ -708,19 +701,27 @@ msgid "binary byte order, may be one of: native, big-endian"
 msgstr ""
 
 #: cobc/config.def:92
-msgid "how to interpret 'ASSIGN word': as 'ASSIGN EXTERNAL word' or 'ASSIGN DYNAMIC word', may be one of: dynamic, external, ibm (= external), mf (= dynamic)"
+msgid ""
+"how to interpret 'ASSIGN word': as 'ASSIGN EXTERNAL word' or 'ASSIGN DYNAMIC "
+"word', may be one of: dynamic, external, ibm (= external), mf (= dynamic)"
 msgstr ""
 
 #: cobc/config.def:95
-msgid "which compiler's rules to apply to SCREEN SECTION item clauses, may be one of: acu, gc, mf, rm, std, xopen"
+msgid ""
+"which compiler's rules to apply to SCREEN SECTION item clauses, may be one "
+"of: acu, gc, mf, rm, std, xopen"
 msgstr ""
 
 #: cobc/config.def:98
-msgid "whether DECIMAL-POINT IS COMMA has effect in XML/JSON GENERATE, may be one of: none, xml, json, all"
+msgid ""
+"whether DECIMAL-POINT IS COMMA has effect in XML/JSON GENERATE, may be one "
+"of: none, xml, json, all"
 msgstr ""
 
 #: cobc/config.def:101
-msgid "checking for subscript (only done with EC-BOUND-SUBSCRIPT active), may be one of: full, max, record"
+msgid ""
+"checking for subscript (only done with EC-BOUND-SUBSCRIPT active), may be "
+"one of: full, max, record"
 msgstr ""
 
 #: cobc/config.def:106
@@ -744,9 +745,8 @@ msgid "adjust items following OCCURS DEPENDING (implies complex-odo)"
 msgstr ""
 
 #: cobc/config.def:121
-#, fuzzy
 msgid "applies JUSTIFY with VALUE clause"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:124
 msgid "allow REDEFINES to other than last equal level number"
@@ -757,7 +757,9 @@ msgid "allow certain syntax variations (e.g. REDEFINES position)"
 msgstr ""
 
 #: cobc/config.def:130
-msgid "allow zero length reference-modification (only changed with EC-BOUND-REF-MOD active)"
+msgid ""
+"allow zero length reference-modification (only changed with EC-BOUND-REF-MOD "
+"active)"
 msgstr ""
 
 #: cobc/config.def:133
@@ -785,7 +787,9 @@ msgid "exit point of any currently executing perform is recognized if reached"
 msgstr ""
 
 #: cobc/config.def:151
-msgid "limit precision in intermediate results to precision of final result (less accurate)"
+msgid ""
+"limit precision in intermediate results to precision of final result (less "
+"accurate)"
 msgstr ""
 
 #: cobc/config.def:154
@@ -793,7 +797,8 @@ msgid "evaluate constant expressions at compile time"
 msgstr ""
 
 #: cobc/config.def:157
-msgid "allow hexadecimal value 'F' for NUMERIC test of signed PACKED DECIMAL field"
+msgid ""
+"allow hexadecimal value 'F' for NUMERIC test of signed PACKED DECIMAL field"
 msgstr ""
 
 #: cobc/config.def:160
@@ -801,11 +806,14 @@ msgid "program names don't lead to a reserved identifier"
 msgstr ""
 
 #: cobc/config.def:163
-msgid "set WITH UPDATE clause as default for ACCEPT dest-item, instead of WITH NO UPDATE"
+msgid ""
+"set WITH UPDATE clause as default for ACCEPT dest-item, instead of WITH NO "
+"UPDATE"
 msgstr ""
 
 #: cobc/config.def:166
-msgid "set WITH AUTO clause as default for ACCEPT dest-item, instead of WITH TAB"
+msgid ""
+"set WITH AUTO clause as default for ACCEPT dest-item, instead of WITH TAB"
 msgstr ""
 
 #: cobc/config.def:169
@@ -817,7 +825,9 @@ msgid "NO-ECHO hides input with asterisks like SECURE"
 msgstr ""
 
 #: cobc/config.def:175
-msgid "assume a field DISPLAY starts at LINE 0 COL 0 (i.e. at the cursor), not LINE 1 COL 1"
+msgid ""
+"assume a field DISPLAY starts at LINE 0 COL 0 (i.e. at the cursor), not LINE "
+"1 COL 1"
 msgstr ""
 
 #: cobc/config.def:178
@@ -837,7 +847,9 @@ msgid "imply zero in move of non-numeric literal to numeric items"
 msgstr ""
 
 #: cobc/config.def:190
-msgid "implicitly define a variable if an ASSIGN DYNAMIC does not match any data item"
+msgid ""
+"implicitly define a variable if an ASSIGN DYNAMIC does not match any data "
+"item"
 msgstr ""
 
 #: cobc/config.def:193
@@ -846,21 +858,26 @@ msgstr ""
 
 #: cobc/config.def:199
 msgid ""
-"check contents of Area A (when reference format supports Area A enforcement),\n"
+"check contents of Area A (when reference format supports Area A "
+"enforcement),\n"
 "                         enabled checks include:\n"
-"                         * division, section, paragraph names, level indicators (FD, SD, RD, and CD),\n"
-"                           and toplevel numbers (01 and 77) must start in Area A;\n"
+"                         * division, section, paragraph names, level "
+"indicators (FD, SD, RD, and CD),\n"
+"                           and toplevel numbers (01 and 77) must start in "
+"Area A;\n"
 "                         * statements must not start in Area A; and\n"
 "                         * separator periods must not be within Area A"
 msgstr ""
 
 #: cobc/config.def:209
-msgid "comment paragraphs in IDENTIFICATION DIVISION (AUTHOR, DATE-WRITTEN, ...)"
+msgid ""
+"comment paragraphs in IDENTIFICATION DIVISION (AUTHOR, DATE-WRITTEN, ...)"
 msgstr ""
 
 #: cobc/config.def:217
 msgid ""
-"apply partial replacing with literal source operand even when it replaces with spaces only;\n"
+"apply partial replacing with literal source operand even when it replaces "
+"with spaces only;\n"
 "                         * \"skip\" prevents such replacements"
 msgstr ""
 
@@ -873,19 +890,16 @@ msgid "MULTIPLE-FILE-TAPE clause"
 msgstr ""
 
 #: cobc/config.def:227
-#, fuzzy
 msgid "LABEL-RECORDS clause"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:230
-#, fuzzy
 msgid "VALUE-OF clause"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:233
-#, fuzzy
 msgid "DATA-RECORDS clause"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:236
 msgid "OCCURS clause on top-level"
@@ -896,9 +910,8 @@ msgid "SAME AS clause"
 msgstr ""
 
 #: cobc/config.def:242 cobc/parser.y:7904
-#, fuzzy
 msgid "TYPE TO clause"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:245 cobc/parser.y:7927
 msgid "USAGE type-name"
@@ -917,19 +930,16 @@ msgid "SPECIAL-NAMES clause"
 msgstr ""
 
 #: cobc/config.def:257
-#, fuzzy
 msgid "GO TO statement without name"
-msgstr "GO TO ¤ËÊ£¿ô¤Î¼êÂ³¤­Ì¾¤¬»ØÄê¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/config.def:260
-#, fuzzy
 msgid "STOP-literal statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:263
-#, fuzzy
 msgid "STOP-identifier statement"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:266
 msgid "STOP ERROR statement"
@@ -956,67 +966,56 @@ msgid "listing-directive statement TITLE"
 msgstr ""
 
 #: cobc/config.def:287
-#, fuzzy
 msgid "ENTRY statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:290
-#, fuzzy
 msgid "move noninteger to alphanumeric"
-msgstr "ÈóÀ°¿ô¤«¤é±Ñ¿ô»ú¹àÌÜ¤Ø¤Î MOVE ¤Ï½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:293
-#, fuzzy
 msgid "move figurative constants to numeric"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:296
-#, fuzzy
 msgid "move figurative constant SPACE to numeric"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:299
-#, fuzzy
 msgid "move figurative constant QUOTE to numeric"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:302
-#, fuzzy
 msgid "OCCURS DEPENDING ON without to"
-msgstr "OCCURS DEPENDING ON `%s' ¤¬ÈÏ°Ï¤ò±Û¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: cobc/config.def:305 cobc/parser.y:11443
 msgid "section segments"
 msgstr ""
 
 #: cobc/config.def:308
-#, fuzzy
 msgid "ALTER statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:311
 msgid "OVERFLOW clause for CALL"
 msgstr ""
 
 #: cobc/config.def:314
-#, fuzzy
 msgid "boolean literals (B'1010')"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:317
-#, fuzzy
 msgid "hexadecimal-boolean literals (BX'A')"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/config.def:320
-#, fuzzy
 msgid "national literals (N'UTF-16 string')"
-msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/config.def:323
-#, fuzzy
 msgid "hexadecimal-national literals (NX'265E')"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/config.def:326
 msgid "non-standard national literals (NC'UTF-16 string')"
@@ -1031,7 +1030,9 @@ msgid "ACUCOBOL-GT literals (#B #O #H #X)"
 msgstr ""
 
 #: cobc/config.def:335
-msgid "EBCDIC symbolic characters in literals (\" \"135,151,151\"bar\"195, 194\"Z\" for \" foobarBAZ\")"
+msgid ""
+"EBCDIC symbolic characters in literals (\" \"135,151,151\"bar\"195, 194\"Z\" "
+"for \" foobarBAZ\")"
 msgstr ""
 
 #: cobc/config.def:338 cobc/pplex.l:2428
@@ -1055,12 +1056,13 @@ msgid "allow larger REDEFINES items"
 msgstr ""
 
 #: cobc/config.def:354
-#, fuzzy
 msgid "constants defined in SPECIAL-NAMES"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:357
-msgid "constant with level 78 item (note: has left to right precedence in expressions)"
+msgid ""
+"constant with level 78 item (note: has left to right precedence in "
+"expressions)"
 msgstr ""
 
 #: cobc/config.def:360
@@ -1104,10 +1106,8 @@ msgid "allow >> DEFINE CONSTANT var AS literal"
 msgstr ""
 
 #: cobc/config.def:390
-#, fuzzy
-#| msgid "REDEFINES clause must follow entry-name"
 msgid "REDEFINES clause not following entry-name in definition"
-msgstr "REDEFINES ¶ç¤Ï¹àÌÜÌ¾¤ÎÄ¾¸å¤Ë¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:393
 msgid "record sizes does not match RECORD clause"
@@ -1115,9 +1115,8 @@ msgstr ""
 
 #: cobc/config.def:396 cobc/parser.y:5991 cobc/parser.y:6005 cobc/parser.y:6018
 #: cobc/parser.y:6029
-#, fuzzy
 msgid "RECORD DELIMITER clause"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/config.def:399
 msgid "BINARY-SEQUENTIAL and LINE-SEQUENTIAL phrases in RECORD DELIMITER"
@@ -1132,7 +1131,9 @@ msgid "missing statement (e.g. empty IF / PERFORM)"
 msgstr ""
 
 #: cobc/config.def:408
-msgid "missing period in PROCEDURE DIVISION (when reference format supports Area A enforcement)"
+msgid ""
+"missing period in PROCEDURE DIVISION (when reference format supports Area A "
+"enforcement)"
 msgstr ""
 
 #: cobc/config.def:411
@@ -1194,23 +1195,23 @@ msgid "note: "
 msgstr ""
 
 #: cobc/error.c:162
-#, fuzzy, c-format
+#, c-format
 msgid "in section '%s':"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/error.c:173
-#, fuzzy, c-format
+#, c-format
 msgid "in paragraph '%s':"
-msgstr "%s: ÃÊÍî `%s':\n"
+msgstr ""
 
 #: cobc/error.c:227 cobc/error.c:231 cobc/error.c:234
 msgid "too many errors"
 msgstr ""
 
 #: cobc/error.c:243
-#, fuzzy, c-format
+#, c-format
 msgid "in file included from "
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:261 libcob/common.c:9146
 msgid "configuration error:"
@@ -1229,47 +1230,46 @@ msgstr ""
 #: cobc/error.c:619 cobc/error.c:974
 #, c-format
 msgid "%s is archaic in %s"
-msgstr "%s ¤Ï %s ¤Ç¤Ï¸Å¤¤»ÅÍÍ¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:623 cobc/error.c:978
 #, c-format
 msgid "%s is obsolete in %s"
-msgstr "%s ¤Ï %s ¤Ç¤ÏÇÑÍ×ÁÇ¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:629 cobc/error.c:984 cobc/parser.y:5993
 #, c-format
 msgid "%s ignored"
-msgstr "%s ¤òÌµ»ë¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/error.c:635 cobc/error.c:994
-#, fuzzy, c-format
+#, c-format
 msgid "%s does not conform to %s"
-msgstr "%s ¤Ï %s ¤Ë½àµò¤·¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/error.c:651
-#, fuzzy
 msgid "configuration warning:"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:1040 cobc/error.c:1069
-#, fuzzy, c-format
+#, c-format
 msgid "redefinition of '%s'"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/error.c:1046 cobc/error.c:1080
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' previously defined here"
-msgstr "`%s' ¤Ï¤³¤³¤ÇÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/error.c:1124 cobc/error.c:1130
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not defined"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:1126
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/error.c:1128 cobc/parser.y:7941
 #, c-format
@@ -1277,25 +1277,25 @@ msgid "'%s' is not defined, but is a reserved word in another dialect"
 msgstr ""
 
 #: cobc/error.c:1167
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is ambiguous; needs qualification"
-msgstr "%s ¤ÏÂ¿½ÅÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹¡£°ì°Õ¤Ë½¤¾þ¤·¤Æ²¼¤µ¤¤"
+msgstr ""
 
 #: cobc/error.c:1197
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is a special register"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/error.c:1200
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' internally defined"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:1204 cobc/parser.y:18772 cobc/parser.y:18777 cobc/typeck.c:5166
 #: cobc/typeck.c:5213 cobc/typeck.c:5214
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' defined here"
-msgstr "`%s' ¤Ï¤³¤³¤ÇÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/error.c:1215
 #, c-format
@@ -1303,29 +1303,29 @@ msgid "fatal error: %s"
 msgstr ""
 
 #: cobc/error.c:1224
-#, fuzzy, c-format
+#, c-format
 msgid "group item '%s' cannot have %s clause"
-msgstr "¥°¥ë¡¼¥×¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/error.c:1239
-#, fuzzy, c-format
+#, c-format
 msgid "constant item '%s' requires a %s clause"
-msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ë¤Ï %s ¶ç¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:1243
-#, fuzzy, c-format
+#, c-format
 msgid "level %02d item '%s' requires a %s clause"
-msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ë¤Ï %s ¶ç¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/error.c:1258
-#, fuzzy, c-format
+#, c-format
 msgid "constant item '%s' can only have a %s clause"
-msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/error.c:1262
-#, fuzzy, c-format
+#, c-format
 msgid "level %02d item '%s' can only have a %s clause"
-msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:139
 msgid "constant expression has Divide by ZERO"
@@ -1350,9 +1350,9 @@ msgid "missing left parenthesis"
 msgstr ""
 
 #: cobc/field.c:323
-#, fuzzy, c-format
+#, c-format
 msgid "invalid operator '%s' in expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/field.c:342
 #, c-format
@@ -1360,54 +1360,52 @@ msgid "'%c' operator misplaced"
 msgstr ""
 
 #: cobc/field.c:403
-#, fuzzy, c-format
+#, c-format
 msgid "invalid level number '%s'"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/field.c:463 cobc/field.c:502
-#, fuzzy
 msgid "level number must begin with 01 or 77"
-msgstr "¥ì¥Ù¥ëÈÖ¹æ¤Ï 01 ¤« 77 ¤Ç»Ï¤Þ¤é¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:562 cobc/field.c:566
-#, fuzzy, c-format
+#, c-format
 msgid "no previous data item of level %02d"
-msgstr "¥ì¥Ù¥ë %02d ¤Î¥Ç¡¼¥¿¹àÌÜ¤¬Á°¤Ë¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:631
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be qualified here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:637
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be subscripted here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:653 cobc/field.c:664
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not defined in '%s'"
-msgstr "`%s' ¤Ï `%s' ¤ÎÃæ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:671
-#, fuzzy
 msgid "level number of REDEFINES entries must be identical"
-msgstr "REDEFINES ¶ç¤Î¹àÌÜ¤ÏÆ±¤¸¥ì¥Ù¥ëÈÖ¹æ¤Ç¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:676
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not the original definition"
-msgstr "`%s' ¤ÏºÇ½é¤ÎÄêµÁ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:720 cobc/parser.y:1051
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate %s"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/field.c:878 cobc/parser.y:733
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate %s clause"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/field.c:988
 #, c-format
@@ -1420,14 +1418,14 @@ msgid "%s clause not compatible with USAGE %s"
 msgstr ""
 
 #: cobc/field.c:1140 cobc/field.c:1159 cobc/field.c:1227 cobc/field.c:1238
-#, fuzzy, c-format
+#, c-format
 msgid "PICTURE clause required for '%s'"
-msgstr "`%s' ¤Ë¤Ï PICTURE ¶ç¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/field.c:1234
-#, fuzzy, c-format
+#, c-format
 msgid "a non-numeric literal is expected for '%s'"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/field.c:1247
 #, c-format
@@ -1445,29 +1443,29 @@ msgid "'%s' ANY LENGTH must be 01 level"
 msgstr ""
 
 #: cobc/field.c:1279
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY LENGTH cannot be BASED/EXTERNAL"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1283 cobc/field.c:1313
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY LENGTH has invalid definition"
-msgstr "`%s' ¤ÏºÇ½é¤ÎÄêµÁ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1295
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY NUMERIC must be PIC 9"
-msgstr "`%s' ¤Ï OCCURS DEPENDING ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1301
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY LENGTH must be PIC X, PIC U, PIC N or PIC 1"
-msgstr "`%s' ¤Ï OCCURS DEPENDING ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1311
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY NUMERIC has invalid definition"
-msgstr "`%s' ¤ÏºÇ½é¤ÎÄêµÁ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1327
 #, c-format
@@ -1490,9 +1488,9 @@ msgid "'%s' EXTERNAL not allowed with REDEFINES"
 msgstr ""
 
 #: cobc/field.c:1350
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' BASED not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1353
 #, c-format
@@ -1500,53 +1498,53 @@ msgid "'%s' BASED not allowed with REDEFINES"
 msgstr ""
 
 #: cobc/field.c:1356
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' BASED only allowed at the 01 and 77 levels"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1383
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have an OCCURS clause due to '%s'"
-msgstr "`%s' ¤Ï `%s' ¤Î¤¿¤á OCCURS ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1402
-#, fuzzy, c-format
+#, c-format
 msgid "the original definition '%s' should not have an OCCURS clause"
-msgstr "`%s' ¤Î¸µ¤ÎÄêµÁ¤Ë¤Ï OCCURS ¤òÉÕ¤±¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1408
-#, fuzzy, c-format
+#, c-format
 msgid "the original definition '%s' should not have an ANY LENGTH clause"
-msgstr "`%s' ¤Î¸µ¤ÎÄêµÁ¤Ë¤Ï OCCURS ¤òÉÕ¤±¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1415
 msgid "REDEFINES must follow the original definition"
-msgstr "REDEFINES ¶ç¤Ï»²¾È¸µ¤Î¹àÌÜ¤ÎÄ¾¸å¤Ë¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1423
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be variable length"
-msgstr "`%s' ¤Ï²ÄÊÑÄ¹¤Ë½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1426
-#, fuzzy, c-format
+#, c-format
 msgid "the original definition '%s' cannot be variable length"
-msgstr "`%s' ¤Î¸µ¤ÎÄêµÁ¤Ï²ÄÊÑÄ¹¤Ç¤¢¤Ã¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1445 cobc/field.c:1708
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have JUSTIFIED RIGHT clause"
-msgstr "`%s' ¤Ï JUSTIFIED RIGHT ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1453
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have BLANK WHEN ZERO clause"
-msgstr "`%s' ¤Ï PICTURE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1460
-#, fuzzy, c-format
+#, c-format
 msgid "SCREEN group item '%s' has invalid clause"
-msgstr "¥°¥ë¡¼¥×¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1548
 #, c-format
@@ -1554,9 +1552,9 @@ msgid "%s USAGE %s incompatible with %s USAGE %s"
 msgstr ""
 
 #: cobc/field.c:1629
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have PICTURE clause"
-msgstr "`%s' ¤Ï PICTURE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1662
 #, c-format
@@ -1572,24 +1570,25 @@ msgid "elementary items with SIGN clause must be USAGE DISPLAY or NATIONAL"
 msgstr ""
 
 #: cobc/field.c:1720
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have S in PICTURE string and BLANK WHEN ZERO"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1725
 #, c-format
-msgid "'%s' cannot have BLANK WHEN ZERO without being USAGE DISPLAY or NATIONAL"
+msgid ""
+"'%s' cannot have BLANK WHEN ZERO without being USAGE DISPLAY or NATIONAL"
 msgstr ""
 
 #: cobc/field.c:1737
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have * in PICTURE string and BLANK WHEN ZERO"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1744
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not numeric, so cannot have BLANK WHEN ZERO"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:1798
 #, c-format
@@ -1601,9 +1600,9 @@ msgid "unexpected VALUES ARE for elementary item"
 msgstr ""
 
 #: cobc/field.c:1836 cobc/field.c:1840
-#, fuzzy, c-format
+#, c-format
 msgid "initial VALUE clause ignored for %s item '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/field.c:1853
 msgid "FULL has no effect on numeric items; you may want REQUIRED or PIC Z"
@@ -1661,15 +1660,21 @@ msgid "'%s' needs a PIC, FROM, TO, USING, VALUE, BELL, BLANK or ERASE clause"
 msgstr ""
 
 #: cobc/field.c:2042
-msgid "cannot use AUTO, FULL, PROMPT, REQUIRED or SECURE on elementary item without TO or USING"
+msgid ""
+"cannot use AUTO, FULL, PROMPT, REQUIRED or SECURE on elementary item without "
+"TO or USING"
 msgstr ""
 
 #: cobc/field.c:2049
-msgid "cannot use BLANK WHEN ZERO, JUSTIFIED, OCCURS or SIGN on item without FROM, TO or USING"
+msgid ""
+"cannot use BLANK WHEN ZERO, JUSTIFIED, OCCURS or SIGN on item without FROM, "
+"TO or USING"
 msgstr ""
 
 #: cobc/field.c:2068
-msgid "cannot use AUTO, FULL, REQUIRED or SECURE on elementary item without FROM, TO or USING"
+msgid ""
+"cannot use AUTO, FULL, REQUIRED or SECURE on elementary item without FROM, "
+"TO or USING"
 msgstr ""
 
 #: cobc/field.c:2073
@@ -1677,14 +1682,12 @@ msgid "cannot use BLANK WHEN ZERO, JUSTIFIED or SIGN without FROM, TO or USING"
 msgstr ""
 
 #: cobc/field.c:2090
-#, fuzzy
 msgid "cannot have BLANK WHEN ZERO without PIC"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:2093
-#, fuzzy
 msgid "cannot have JUSTIFIED without PIC"
-msgstr "`%s' ¤Ï JUSTIFIED RIGHT ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:2113
 msgid "cannot have AUTO without FROM, TO or USING"
@@ -1699,29 +1702,27 @@ msgid "SECURE can be used with TO only"
 msgstr ""
 
 #: cobc/field.c:2127
-#, fuzzy
-#| msgid "READ must be executed first"
 msgid "SECURE must be used with TO"
-msgstr "READ ¤òÀè¤Ë¼Â¹Ô¤·¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:2146
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' does nothing"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/field.c:2361
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' 77 level is not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:2399
 msgid "OCCURS and multi COLUMNs is not allowed"
 msgstr ""
 
 #: cobc/field.c:2419
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate LINE %d ignored"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/field.c:2870
 #, c-format
@@ -1733,19 +1734,19 @@ msgid "larger REDEFINES"
 msgstr ""
 
 #: cobc/field.c:2898 cobc/field.c:3222 cobc/field.c:3227
-#, fuzzy, c-format
+#, c-format
 msgid "size of '%s' larger than size of '%s'"
-msgstr "`%s' ¤Î¥µ¥¤¥º¤¬ `%s' ¤Î¥µ¥¤¥º¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/field.c:3045 cobc/field.c:3129 cobc/parser.y:832
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be larger than %d bytes"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:3086 cobc/field.c:3094
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' binary field cannot be larger than %d digits"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/field.c:3353 cobc/parser.y:791 cobc/parser.y:793 cobc/parser.y:6529
 #: cobc/parser.y:6539 cobc/parser.y:7625 cobc/parser.y:7628 cobc/parser.y:7630
@@ -1865,7 +1866,8 @@ msgstr ""
 
 #: cobc/flag.def:88
 msgid ""
-"  -fno-dump=<scope>     exclude data fields from dumping on abort, <scope> may\n"
+"  -fno-dump=<scope>     exclude data fields from dumping on abort, <scope> "
+"may\n"
 "                        be a combination of: ALL, WS, LS, RD, FD, SC, LO\n"
 "                        default if no scope specified: ALL"
 msgstr ""
@@ -1903,7 +1905,8 @@ msgid "  -fextra-brace         generate extra braces in C source"
 msgstr ""
 
 #: cobc/flag.def:120
-msgid "  -fcorrect-numeric     attempt correction of invalid numeric display items"
+msgid ""
+"  -fcorrect-numeric     attempt correction of invalid numeric display items"
 msgstr ""
 
 #: cobc/flag.def:123
@@ -1939,16 +1942,15 @@ msgid ""
 msgstr ""
 
 #: cobc/flag.def:147
-#, fuzzy
-msgid "  -fsyntax-only         syntax error checking only; don't emit any output"
-msgstr "Ê¸Ë¡¥Á¥§¥Ã¥¯¤Î¤ß¡£²¿¤â½ÐÎÏ¤·¤Ê¤¤"
+msgid ""
+"  -fsyntax-only         syntax error checking only; don't emit any output"
+msgstr ""
 
 #: cobc/flag.def:150
-#, fuzzy
 msgid ""
 "  -fdebugging-line      enable debugging lines\n"
 "                        * 'D' in indicator column or floating >>D"
-msgstr "¥Ç¥Ð¥Ã¥°¹Ô¤òÍ­¸ú¤Ë¤¹¤ë"
+msgstr ""
 
 #: cobc/flag.def:154
 msgid ""
@@ -1957,7 +1959,8 @@ msgid ""
 msgstr ""
 
 #: cobc/flag.def:158
-msgid "  -fimplicit-init       automatic initialization of the COBOL runtime system"
+msgid ""
+"  -fimplicit-init       automatic initialization of the COBOL runtime system"
 msgstr ""
 
 #: cobc/flag.def:161
@@ -1980,11 +1983,15 @@ msgid ""
 msgstr ""
 
 #: cobc/flag.def:174
-msgid "  -fsection-exit-check  check that code execution does not leave the scope of SECTIONs"
+msgid ""
+"  -fsection-exit-check  check that code execution does not leave the scope "
+"of SECTIONs"
 msgstr ""
 
 #: cobc/flag.def:177
-msgid "  -fimplicit-goback-check\tcheck that code execution does not end implicit at end of PROCEDURE DIVISION"
+msgid ""
+"  -fimplicit-goback-check\tcheck that code execution does not end implicit "
+"at end of PROCEDURE DIVISION"
 msgstr ""
 
 #: cobc/flag.def:180
@@ -1995,7 +2002,8 @@ msgstr ""
 
 #: cobc/flag.def:184
 msgid ""
-"  -fmfcomment           '*' in column 1 treated as comment with listing suppression\n"
+"  -fmfcomment           '*' in column 1 treated as comment with listing "
+"suppression\n"
 "                        * FIXED/COBOL85/VARIABLE format only"
 msgstr ""
 
@@ -2024,13 +2032,14 @@ msgid ""
 msgstr ""
 
 #: cobc/flag.def:211
-#, fuzzy
-msgid "  -fstatic-call         output static function calls for the CALL statement"
-msgstr "CALL Ê¸¤ÇÀÅÅª´Ø¿ô¸Æ¤Ó½Ð¤·¤ò¹Ô¤Ê¤¦"
+msgid ""
+"  -fstatic-call         output static function calls for the CALL statement"
+msgstr ""
 
 #: cobc/flag.def:214
 msgid ""
-"  -fno-gen-c-decl-static-call\tdisable generation of C function declarations\n"
+"  -fno-gen-c-decl-static-call\tdisable generation of C function "
+"declarations\n"
 "                        for subroutines with static CALL"
 msgstr ""
 
@@ -2085,11 +2094,15 @@ msgid ""
 msgstr ""
 
 #: cobc/flag.def:253
-msgid "  -fno-diagnostics-show-caret\tdo not display source context on warning/error diagnostic"
+msgid ""
+"  -fno-diagnostics-show-caret\tdo not display source context on warning/"
+"error diagnostic"
 msgstr ""
 
 #: cobc/flag.def:256
-msgid "  -fno-diagnostics-show-line-numbers\tsuppress display of line numbers in diagnostics"
+msgid ""
+"  -fno-diagnostics-show-line-numbers\tsuppress display of line numbers in "
+"diagnostics"
 msgstr ""
 
 #: cobc/help.c:33
@@ -2184,7 +2197,8 @@ msgid ""
 msgstr ""
 
 #: cobc/help.c:87
-msgid "  -F, --free            use free source format (alias for -fformat=free)"
+msgid ""
+"  -F, --free            use free source format (alias for -fformat=free)"
 msgstr ""
 
 #: cobc/help.c:88
@@ -2219,7 +2233,8 @@ msgid ""
 msgstr ""
 
 #: cobc/help.c:100
-msgid "  -fno-ec=<exception-name>\tdisable code generation for <exception-name>"
+msgid ""
+"  -fno-ec=<exception-name>\tdisable code generation for <exception-name>"
 msgstr ""
 
 #: cobc/help.c:101
@@ -2249,11 +2264,13 @@ msgid "  -c                    compile and assemble, but do not link"
 msgstr ""
 
 #: cobc/help.c:108
-msgid "  -T <file>             generate and place a wide program listing into <file>"
+msgid ""
+"  -T <file>             generate and place a wide program listing into <file>"
 msgstr ""
 
 #: cobc/help.c:109
-msgid "  -t <file>             generate and place a program listing into <file>"
+msgid ""
+"  -t <file>             generate and place a program listing into <file>"
 msgstr ""
 
 #: cobc/help.c:110
@@ -2315,24 +2332,20 @@ msgid "  --list-reserved       display reserved words"
 msgstr ""
 
 #: cobc/help.c:128
-#, fuzzy
 msgid "  --list-intrinsics     display intrinsic functions"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/help.c:129
-#, fuzzy
 msgid "  --list-mnemonics      display mnemonic names"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/help.c:130
-#, fuzzy
 msgid "  --list-exceptions     display exception names"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/help.c:131
-#, fuzzy
 msgid "  --list-system         display system routines"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/help.c:132
 msgid ""
@@ -2353,12 +2366,12 @@ msgid "  -ext <extension>      add file extension for resolving COPY"
 msgstr ""
 
 #: cobc/help.c:143
-#, fuzzy
 msgid "Warning options:"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/help.c:144
-msgid "  -Wall                 enable most warnings (all except as noted below)"
+msgid ""
+"  -Wall                 enable most warnings (all except as noted below)"
 msgstr ""
 
 #: cobc/help.c:145
@@ -2370,7 +2383,8 @@ msgid "  -w                    disable all warnings"
 msgstr ""
 
 #: cobc/help.c:147
-msgid "  -Wno-<warning>        disable warning enabled by default, -Wall or -Wextra"
+msgid ""
+"  -Wno-<warning>        disable warning enabled by default, -Wall or -Wextra"
 msgstr ""
 
 #. TRANSLATORS: This msgid is appended to msgid for -Wno-pending and others
@@ -2384,7 +2398,8 @@ msgid "                        * NOT set with -Wall"
 msgstr ""
 
 #: cobc/help.c:165
-msgid "  -fdiagnostics-plain-output\tmake diagnostic output as plain as possible"
+msgid ""
+"  -fdiagnostics-plain-output\tmake diagnostic output as plain as possible"
 msgstr ""
 
 #: cobc/help.c:166
@@ -2473,7 +2488,8 @@ msgid "special register to enable"
 msgstr ""
 
 #: cobc/help.c:287
-msgid "<word> or <word>:<definition>, where definition uses backslash escaped spaces"
+msgid ""
+"<word> or <word>:<definition>, where definition uses backslash escaped spaces"
 msgstr ""
 
 #: cobc/parser.y:307
@@ -2496,9 +2512,9 @@ msgid "start of statement in Area A"
 msgstr ""
 
 #: cobc/parser.y:428
-#, fuzzy, c-format
+#, c-format
 msgid "unreachable statement '%s'"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:542
 #, c-format
@@ -2516,25 +2532,23 @@ msgid "maximum nested program depth exceeded (%d)"
 msgstr ""
 
 #: cobc/parser.y:636 cobc/parser.y:663
-#, fuzzy, c-format
+#, c-format
 msgid "%s statement not terminated by %s"
-msgstr "%s Ê¸¤¬ END-%s ¤Ç½ª¤ï¤Ã¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:666
-#, fuzzy, c-format
+#, c-format
 msgid "%s statement not terminated"
-msgstr "%s Ê¸¤¬ END-%s ¤Ç½ª¤ï¤Ã¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:708
-#, fuzzy
 msgid "USE statement invalid for SD file"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:751
-#, fuzzy, c-format
-#| msgid "%s ignored"
+#, c-format
 msgid "%s is ignored"
-msgstr "%s ¤òÌµ»ë¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:760
 #, c-format
@@ -2564,9 +2578,8 @@ msgid "OCCURS TO must be greater than OCCURS FROM"
 msgstr ""
 
 #: cobc/parser.y:823
-#, fuzzy
 msgid "OCCURS DEPENDING ON without TO phrase"
-msgstr "GO TO ¤ËÊ£¿ô¤Î¼êÂ³¤­Ì¾¤¬»ØÄê¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:899
 #, c-format
@@ -2584,14 +2597,14 @@ msgid "%s incorrectly after %s"
 msgstr ""
 
 #: cobc/parser.y:1208
-#, fuzzy, c-format
+#, c-format
 msgid "redefinition of program name '%s'"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:1213
-#, fuzzy, c-format
+#, c-format
 msgid "redefinition of program ID '%s'"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:1247
 #, c-format
@@ -2617,9 +2630,9 @@ msgid "currency symbol must be one character long"
 msgstr ""
 
 #: cobc/parser.y:1546
-#, fuzzy, c-format
+#, c-format
 msgid "invalid character '%c' in currency symbol"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:1562
 msgid "prototype has same name as current function and will be ignored"
@@ -2641,29 +2654,25 @@ msgid "ORGANIZATION %s is incompatible with RECORD DELIMITER"
 msgstr ""
 
 #: cobc/parser.y:1694 cobc/parser.y:2142 cobc/typeck.c:835
-#, fuzzy, c-format
+#, c-format
 msgid "condition-name not allowed here: '%s'"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:1700 cobc/parser.y:2345
-#, fuzzy
 msgid "SCREEN item cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:1703
-#, fuzzy
 msgid "REPORT item cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:1709
-#, fuzzy
 msgid "TYPEDEF item cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:1718
-#, fuzzy
 msgid "elementary item expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:1725
 msgid "item may not reference itself"
@@ -2704,18 +2713,16 @@ msgid "missing CHARACTERS/ALL/LEADING/TRAILING phrase after FOR phrase"
 msgstr ""
 
 #: cobc/parser.y:2081
-#, fuzzy
 msgid "missing value between ALL/LEADING/TRAILING words"
-msgstr "`%s' ¤ÎÁ°¤Ë ALL ¤Þ¤¿¤Ï LEADING¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:2086
 msgid "missing FOR phrase before CHARACTERS/ALL/LEADING/TRAILING phrase"
 msgstr ""
 
 #: cobc/parser.y:2093
-#, fuzzy
 msgid "missing ALL/LEADING/TRAILING before value"
-msgstr "`%s' ¤ÎÁ°¤Ë ALL ¤Þ¤¿¤Ï LEADING¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:2138
 msgid "use of condition-name in place of data-name"
@@ -2746,34 +2753,32 @@ msgid "ambiguous DISPLAY; put items to display on device in separate DISPLAY"
 msgstr ""
 
 #: cobc/parser.y:2301
-#, fuzzy, c-format
+#, c-format
 msgid "%s is not an alphanumeric literal"
-msgstr "`%s' ¤Ï¿ôÃÍ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:2305
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not USAGE DISPLAY"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:2322 cobc/parser.y:19534
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a field"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:2338 cobc/typeck.c:10231
-#, fuzzy, c-format
+#, c-format
 msgid "invalid target for %s"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/parser.y:2347
-#, fuzzy
 msgid "RENAMES item may not be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:2349 cobc/typeck.c:2822 cobc/typeck.c:2913
-#, fuzzy
 msgid "ANY LENGTH item not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:2353
 #, c-format
@@ -2781,30 +2786,26 @@ msgid "item '%s' has wrong class for VALIDATE"
 msgstr ""
 
 #: cobc/parser.y:2362
-#, fuzzy
-#| msgid "REDEFINES clause must follow entry-name"
 msgid "WHEN clause must follow EVERY clause"
-msgstr "REDEFINES ¶ç¤Ï¹àÌÜÌ¾¤ÎÄ¾¸å¤Ë¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:2447 cobc/parser.y:19251
-#, fuzzy
 msgid "non-zero value expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:2453 cobc/tree.c:4803
-#, fuzzy, c-format
+#, c-format
 msgid "RECORD size (IDX) exceeds maximum allowed (%d)"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/parser.y:2457 cobc/tree.c:4807
-#, fuzzy, c-format
+#, c-format
 msgid "RECORD size exceeds maximum allowed (%d)"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/parser.y:2462
-#, fuzzy
 msgid "RECORD clause invalid"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:3595
 msgid "multiple PROGRAM-ID's without matching END PROGRAM"
@@ -2831,37 +2832,34 @@ msgstr ""
 #: cobc/parser.y:5062 cobc/parser.y:5105 cobc/parser.y:5184 cobc/parser.y:5203
 #: cobc/parser.y:5219 cobc/parser.y:5237 cobc/parser.y:5255 cobc/parser.y:5272
 #: cobc/parser.y:5290 cobc/parser.y:7685 cobc/parser.y:9028
-#, fuzzy, c-format
+#, c-format
 msgid "%s not allowed in nested programs"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:4345
 msgid "segment-number must be in range of values 1 to 49"
 msgstr ""
 
 #: cobc/parser.y:4357
-#, fuzzy
 msgid "duplicate CLASSIFICATION clause"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/parser.y:4436
 msgid "PROGRAM phrase"
 msgstr ""
 
 #: cobc/parser.y:4538 cobc/parser.y:4549 cobc/parser.y:4895
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s clause"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:4854 cobc/parser.y:4992
-#, fuzzy
 msgid "type does not match alphabet"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:4998
-#, fuzzy
 msgid "CLASS IS integer IN alphabet-name"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:5018 cobc/parser.y:5022
 msgid "CLASS literal with THRU must have size 1"
@@ -2872,9 +2870,9 @@ msgid "separate currency symbol and currency string"
 msgstr ""
 
 #: cobc/parser.y:5150
-#, fuzzy, c-format
+#, c-format
 msgid "invalid CURRENCY SIGN '%s'"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/parser.y:5377
 msgid "cannot use RELATIVE KEY clause on INDEXED files"
@@ -2906,9 +2904,9 @@ msgid "%s only valid with ORGANIZATION %s"
 msgstr ""
 
 #: cobc/parser.y:5818 cobc/typeck.c:3818
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an alphabet-name"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:5854
 msgid "VSAM status"
@@ -2954,9 +2952,9 @@ msgid "RECORD description missing or invalid"
 msgstr ""
 
 #: cobc/parser.y:6494
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate file description for %s"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/parser.y:6543 cobc/parser.y:7170 cobc/parser.y:7670 cobc/parser.y:13913
 #: cobc/parser.y:17210
@@ -2982,14 +2980,12 @@ msgid "ignoring CODE-SET '%s'"
 msgstr ""
 
 #: cobc/parser.y:6796
-#, fuzzy
 msgid "CODE-SET clause invalid for file type"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:6817
-#, fuzzy
 msgid "REPORT clause with wrong file type"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:6899
 msgid "CD record missing"
@@ -3000,45 +2996,46 @@ msgid "CONSTANT item not at 01 level"
 msgstr ""
 
 #: cobc/parser.y:7517
-#, fuzzy
-#| msgid "REDEFINES clause must follow entry-name"
 msgid "REDEFINES clause not following entry-name"
-msgstr "REDEFINES ¶ç¤Ï¹àÌÜÌ¾¤ÎÄ¾¸å¤Ë¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7590 cobc/parser.y:7620 cobc/parser.y:7662 cobc/parser.y:7751
 #: cobc/parser.y:8606
-#, fuzzy, c-format
+#, c-format
 msgid "%s only allowed at 01/77 level"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7593 cobc/parser.y:7622 cobc/parser.y:7664 cobc/parser.y:8608
 #: cobc/parser.y:8987 cobc/parser.y:9009
-#, fuzzy, c-format
+#, c-format
 msgid "%s requires a data name"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7597 cobc/parser.y:7846
-#, fuzzy, c-format
+#, c-format
 msgid "%s not allowed in %s"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7618 cobc/parser.y:7672 cobc/parser.y:8604 cobc/parser.y:8983
 #: cobc/parser.y:9007
-#, fuzzy, c-format
+#, c-format
 msgid "%s not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7809
-#, fuzzy, c-format
+#, c-format
 msgid "%s requires DEPENDING clause"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7825
-msgid "a locale-format PICTURE string must only consist of '9', '.', '+', 'Z' and the currency-sign"
+msgid ""
+"a locale-format PICTURE string must only consist of '9', '.', '+', 'Z' and "
+"the currency-sign"
 msgstr ""
 
 #: cobc/parser.y:7835
-msgid "DEPENDING clause needs either an OCCURS clause or a variable-length PICTURE"
+msgid ""
+"DEPENDING clause needs either an OCCURS clause or a variable-length PICTURE"
 msgstr ""
 
 #: cobc/parser.y:7841
@@ -3046,19 +3043,19 @@ msgid "only USAGE DISPLAY may specify a variable-length PICTURE"
 msgstr ""
 
 #: cobc/parser.y:7893 cobc/typeck.c:4916
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a locale-name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7939
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a valid USAGE"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:7944
-#, fuzzy, c-format
+#, c-format
 msgid "unknown USAGE: %s"
-msgstr "¸¶°øÉÔÌÀ¤Î¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:8139
 #, c-format
@@ -3066,18 +3063,18 @@ msgid "unknown HANDLE type: %s"
 msgstr ""
 
 #: cobc/parser.y:8347
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not USAGE UTF-8"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:8448
 msgid "INDEXED should follow ASCENDING/DESCENDING"
 msgstr ""
 
 #: cobc/parser.y:8658 cobc/parser.y:8660
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:8709
 msgid "amount of entries in FROM and TO must match"
@@ -3089,9 +3086,9 @@ msgid "entry in FROM (%d) must be <= entry in TO (%d)"
 msgstr ""
 
 #: cobc/parser.y:8985
-#, fuzzy, c-format
+#, c-format
 msgid "%s only allowed at 01 level"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:8989 cobc/parser.y:9011
 #, c-format
@@ -3099,14 +3096,13 @@ msgid "%s and %s combination not allowed"
 msgstr ""
 
 #: cobc/parser.y:9127
-#, fuzzy
 msgid "GLOBAL is not allowed with RD"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:9650
-#, fuzzy, c-format
+#, c-format
 msgid "%s is not valid for VARYING"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:9686
 msgid "LINE with OCCURS is not supported"
@@ -3117,9 +3113,8 @@ msgid "PLUS is not recommended with LEFT, RIGHT or CENTER"
 msgstr ""
 
 #: cobc/parser.y:9728
-#, fuzzy
 msgid "PLUS is not allowed with LEFT, RIGHT or CENTER"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:9766
 msgid "PLUS is ignored on first field of line"
@@ -3143,14 +3138,12 @@ msgid "missing %s"
 msgstr ""
 
 #: cobc/parser.y:10840
-#, fuzzy
 msgid "OCCURS screen items"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:10852
-#, fuzzy
 msgid "GLOBAL screen items"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:10904
 msgid "overriding convention specified in ENTRY-CONVENTION"
@@ -3161,23 +3154,22 @@ msgid "executable program requested but PROCEDURE/ENTRY has USING clause"
 msgstr ""
 
 #: cobc/parser.y:10987 cobc/parser.y:11004 cobc/parser.y:12667
-#, fuzzy, c-format
+#, c-format
 msgid "number of arguments exceeds maximum %d"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:10996
 msgid "CHAINING invalid in user FUNCTION"
 msgstr ""
 
 #: cobc/parser.y:11032
-#, fuzzy
 msgid "ANY LENGTH items may only be BY REFERENCE formal parameters"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11049 cobc/parser.y:12728 cobc/parser.y:12741
-#, fuzzy, c-format
+#, c-format
 msgid "%s not allowed in CHAINED programs"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11051
 msgid "parameters passed BY VALUE"
@@ -3189,9 +3181,8 @@ msgid "SIZE only allowed for BY VALUE items"
 msgstr ""
 
 #: cobc/parser.y:11106 cobc/parser.y:11131
-#, fuzzy
 msgid "invalid value for SIZE"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:11146
 msgid "MEMORY SIZE phrase in CALL statement"
@@ -3202,18 +3193,16 @@ msgid "OPTIONAL only allowed for BY REFERENCE items"
 msgstr ""
 
 #: cobc/parser.y:11177
-#, fuzzy
 msgid "RETURNING clause is required for a FUNCTION"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:11183
 msgid "RETURNING clause cannot be OMITTED for main program"
 msgstr ""
 
 #: cobc/parser.y:11186
-#, fuzzy
 msgid "RETURNING clause cannot be OMITTED for a FUNCTION"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:11199
 msgid "RETURNING item is not defined in LINKAGE SECTION"
@@ -3224,18 +3213,17 @@ msgid "RETURNING item must have level 01"
 msgstr ""
 
 #: cobc/parser.y:11203
-#, fuzzy
 msgid "RETURNING item should not have OCCURS"
-msgstr "`%s' ¤Î¸µ¤ÎÄêµÁ¤Ë¤Ï OCCURS ¤òÉÕ¤±¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11207
 msgid "function RETURNING item may not be ANY LENGTH"
 msgstr ""
 
 #: cobc/parser.y:11421
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a statement"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11424
 #, c-format
@@ -3243,9 +3231,9 @@ msgid "unknown statement '%s'; it may exist in another dialect"
 msgstr ""
 
 #: cobc/parser.y:11428
-#, fuzzy, c-format
+#, c-format
 msgid "unknown statement '%s'"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/parser.y:11446
 msgid "SECTION segment-number must be less than or equal to 99"
@@ -3256,18 +3244,16 @@ msgid "SECTION segment-number in DECLARATIVES must be less than 50"
 msgstr ""
 
 #: cobc/parser.y:11457
-#, fuzzy
 msgid "SECTION segment within DECLARATIVES"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11667 cobc/parser.y:11806
 msgid "non-standard ACCEPT"
 msgstr ""
 
 #: cobc/parser.y:11679
-#, fuzzy
 msgid "PROMPT clause"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:11683
 msgid "SIZE IS clause"
@@ -3290,9 +3276,9 @@ msgid "ALLOCATE CHARACTERS requires RETURNING clause"
 msgstr ""
 
 #: cobc/parser.y:12373
-#, fuzzy, c-format
+#, c-format
 msgid "ignoring %s phrase"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:12375
 msgid "addressing mode should be either 24 or 31 bit"
@@ -3315,9 +3301,8 @@ msgid "ON EXCEPTION ignored because of STATIC CALL"
 msgstr ""
 
 #: cobc/parser.y:12594 cobc/typeck.c:14450
-#, fuzzy
 msgid "invalid mnemonic name"
-msgstr "ÉÔÅö¤Ê¥Ë¡¼¥â¥Ë¥Ã¥¯¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:12618
 msgid "id/literal ignored, using prototype name"
@@ -3328,9 +3313,9 @@ msgid "NESTED phrase is only valid with literal"
 msgstr ""
 
 #: cobc/parser.y:12685
-#, fuzzy, c-format
+#, c-format
 msgid "%s only allowed when arguments are passed %s"
-msgstr "WHEN ¶ç¤Î°ú¿ô¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:12776
 msgid "RETURNING item must have level 01 or 77"
@@ -3354,14 +3339,14 @@ msgid "HANDLE must be a generic HANDLE"
 msgstr ""
 
 #: cobc/parser.y:13661
-#, fuzzy, c-format
+#, c-format
 msgid "HANDLE clause invalid for %s"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:13911 cobc/parser.y:17400
-#, fuzzy, c-format
+#, c-format
 msgid "%s is invalid in nested program"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:13940 cobc/parser.y:13983 cobc/parser.y:13994
 #: cobc/parser.y:14005
@@ -3376,9 +3361,9 @@ msgstr ""
 #: cobc/parser.y:18149 cobc/parser.y:18199 cobc/parser.y:18216
 #: cobc/parser.y:18252 cobc/parser.y:18269 cobc/parser.y:18310
 #: cobc/parser.y:18327
-#, fuzzy, c-format
+#, c-format
 msgid "%s without imperative statement"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:14056 cobc/parser.y:14066
 msgid "WHEN without imperative statement"
@@ -3389,9 +3374,8 @@ msgid "WHEN OTHER without imperative statement"
 msgstr ""
 
 #: cobc/parser.y:14191
-#, fuzzy
 msgid "invalid THROUGH usage"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:14372
 msgid "EXIT PROGRAM is not allowed within a USE GLOBAL procedure"
@@ -3442,9 +3426,8 @@ msgid "INSPECT missing ALL/FIRST/LEADING/TRAILING"
 msgstr ""
 
 #: cobc/parser.y:15390
-#, fuzzy
 msgid "LOCK clauses"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:15547
 msgid "inline PERFORM without imperative statement"
@@ -3456,23 +3439,21 @@ msgid "PERFORM VARYING '%s' (line %d of %s) is not a numeric field"
 msgstr ""
 
 #: cobc/parser.y:15702
-#, fuzzy
 msgid "PERFORM VARYING without BY phrase"
-msgstr "GO TO ¤ËÊ£¿ô¤Î¼êÂ³¤­Ì¾¤¬»ØÄê¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:15742
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an object-reference"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:15782 cobc/typeck.c:13066 cobc/typeck.c:14358
 msgid "LOCK clause invalid with file LOCK AUTOMATIC"
 msgstr ""
 
 #: cobc/parser.y:15787
-#, fuzzy
 msgid "KEY clause invalid with this file type"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:15792 cobc/typeck.c:13062 cobc/typeck.c:14354
 msgid "INVALID KEY clause invalid with this file type"
@@ -3491,9 +3472,8 @@ msgid "table SORT requires KEY phrase"
 msgstr ""
 
 #: cobc/parser.y:16527
-#, fuzzy
 msgid "must be an SD filename"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:16585
 msgid "MERGE requires USING files"
@@ -3532,36 +3512,33 @@ msgid "OUTPUT PROCEDURE invalid with table SORT"
 msgstr ""
 
 #: cobc/parser.y:16668
-#, fuzzy
 msgid "SIZE/LENGTH invalid here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:16717
 msgid "NOT EQUAL condition not allowed on START statement"
 msgstr ""
 
 #: cobc/parser.y:16776
-#, fuzzy, c-format
+#, c-format
 msgid "%s is replaced by %s"
-msgstr "%s ¤Ï %s ¤Ç¤Ï¸Å¤¤»ÅÍÍ¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:16825
 msgid "STOP literal"
 msgstr ""
 
 #: cobc/parser.y:16829
-#, fuzzy
 msgid "STOP identifier"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:16969
 msgid "SUPPRESS statement must be within DECLARATIVES"
 msgstr ""
 
 #: cobc/parser.y:17043
-#, fuzzy
 msgid "UNLOCK invalid for SD files"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:17180 cobc/parser.y:17260
 msgid "USE statement must be within DECLARATIVES"
@@ -3577,14 +3554,13 @@ msgstr ""
 
 #: cobc/parser.y:17310 cobc/parser.y:17319 cobc/parser.y:17337
 #: cobc/parser.y:17373 cobc/typeck.c:5050
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate DEBUGGING target: '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:17335
-#, fuzzy
 msgid "constant item cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:17361
 msgid "duplicate USE DEBUGGING ON ALL PROCEDURES"
@@ -3631,9 +3607,9 @@ msgid "XML GENERATE SUPPRESS clause"
 msgstr ""
 
 #: cobc/parser.y:17920
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a schema name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18055
 msgid "NOT SIZE ERROR before SIZE ERROR"
@@ -3656,60 +3632,53 @@ msgid "NOT INVALID KEY before INVALID KEY"
 msgstr ""
 
 #: cobc/parser.y:18644
-#, fuzzy
 msgid "LINAGE-COUNTER must be qualified here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18647
-#, fuzzy
 msgid "invalid LINAGE-COUNTER usage"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:18658 cobc/parser.y:18754 cobc/parser.y:18843
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a file name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18668
-#, fuzzy
 msgid "LINE-COUNTER must be qualified here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18672
-#, fuzzy
 msgid "invalid LINE-COUNTER usage"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:18683 cobc/parser.y:18708
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a report name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18693
-#, fuzzy
 msgid "PAGE-COUNTER must be qualified here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18697
-#, fuzzy
 msgid "invalid PAGE-COUNTER usage"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:18744 cobc/typeck.c:13027 cobc/typeck.c:13110
 #: cobc/typeck.c:14322
-#, fuzzy, c-format
+#, c-format
 msgid "%s requires a record name as subject"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18771
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' not indexed"
-msgstr "`%s' ¤Ë¤Ï INDEXED BY ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:18776
-#, fuzzy
 msgid "SEARCH ALL requires KEY phrase"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/parser.y:18800 cobc/parser.y:18825
 #, c-format
@@ -3717,85 +3686,76 @@ msgid "multiple reference to '%s' "
 msgstr ""
 
 #: cobc/parser.y:18855
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a CD name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:18869
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a valid report name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19134
-#, fuzzy
 msgid "invalid mnemonic identifier"
-msgstr "ÉÔÅö¤Ê¥Ë¡¼¥â¥Ë¥Ã¥¯¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19214
-#, fuzzy
 msgid "an alphanumeric literal is expected here"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19226
-#, fuzzy
 msgid "a numeric literal is expected here"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19238 cobc/parser.y:19979
-#, fuzzy
 msgid "a non-numeric literal is expected here"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19404 cobc/typeck.c:993 cobc/typeck.c:4825 cobc/typeck.c:7679
 #: cobc/typeck.c:7686
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not numeric"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19420
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a field or file"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19446
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a type-name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19526 cobc/typeck.c:2345 cobc/typeck.c:2401 cobc/typeck.c:2550
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be reference modified"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19627
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a field or alphabet"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19653
-#, fuzzy
 msgid "a subscripted data-item cannot be used here"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/parser.y:19701
-#, fuzzy
 msgid "unsigned integer value expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19713 cobc/parser.y:19717 cobc/parser.y:19767
-#, fuzzy
 msgid "integer value expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19722
-#, fuzzy
 msgid "invalid symbolic integer"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19738 cobc/parser.y:19742
-#, fuzzy
 msgid "unsigned positive integer value expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/parser.y:19772
 #, c-format
@@ -3825,29 +3785,26 @@ msgid "debugging indicator"
 msgstr ""
 
 #: cobc/pplex.l:348
-#, fuzzy
 msgid "ignoring empty directive"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:358 cobc/pplex.l:431
-#, fuzzy, c-format
+#, c-format
 msgid "ignoring invalid directive: '%s'"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:365
-#, fuzzy
 msgid "ignoring invalid directive"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:372
-#, fuzzy
 msgid "VCS directive"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/pplex.l:440 cobc/pplex.l:461
-#, fuzzy, c-format
+#, c-format
 msgid "ignoring unknown directive: '%s'"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:1164
 msgid "IF/ELIF/ELSE directive without matching END-IF"
@@ -3863,14 +3820,14 @@ msgid "copybook not found in library '%s', library-name ignored"
 msgstr ""
 
 #: cobc/pplex.l:1667
-#, fuzzy, c-format
+#, c-format
 msgid "ignoring %s directive because of %s"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:1854
-#, fuzzy, c-format
+#, c-format
 msgid "directive nest depth exceeded: %d"
-msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/pplex.l:1872
 msgid "ELSE directive without matching IF/ELIF"
@@ -3885,18 +3842,17 @@ msgid "ELIF directive without matching IF/ELIF"
 msgstr ""
 
 #: cobc/pplex.l:1926
-#, fuzzy, c-format
+#, c-format
 msgid "invalid internal case: %u"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/pplex.l:2139
 msgid "buffer overrun - too many continuation lines"
 msgstr ""
 
 #: cobc/pplex.l:2236 cobc/pplex.l:2246
-#, fuzzy
 msgid "line not terminated by a newline"
-msgstr "¥Õ¥¡¥¤¥ë¤¬²þ¹Ô¤Ç½ª¤ï¤Ã¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/pplex.l:2240 cobc/pplex.l:2250
 #, c-format
@@ -3908,33 +3864,31 @@ msgid "version control conflict marker in file"
 msgstr ""
 
 #: cobc/pplex.l:2423
-#, fuzzy
 msgid "invalid continuation in comment entry"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/pplex.l:2470
-#, fuzzy, c-format
+#, c-format
 msgid "invalid indicator '\\' at column %d"
-msgstr "7 ·åÌÜ¤¬ÉÔÅö¤Ê»Ø¼¨»Ò¤Ç¤¹ `%c'"
+msgstr ""
 
 #: cobc/pplex.l:2482
-#, fuzzy, c-format
+#, c-format
 msgid "invalid indicator '%c' at column %d"
-msgstr "7 ·åÌÜ¤¬ÉÔÅö¤Ê»Ø¼¨»Ò¤Ç¤¹ `%c'"
+msgstr ""
 
 #: cobc/pplex.l:2541 cobc/pplex.l:2552
-#, fuzzy
 msgid "invalid line continuation"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/pplex.l:2560
 msgid "continuation character expected"
 msgstr ""
 
 #: cobc/pplex.l:2628
-#, fuzzy, c-format
+#, c-format
 msgid "source text after program-text area (column %d)"
-msgstr "¥½¡¼¥¹¹Ô¤¬ %d ·å¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:102 cobc/ppparse.y:106
 msgid "partial replacing with literal"
@@ -3945,23 +3899,22 @@ msgid "unexpected COBOL word in partial replacement phrase"
 msgstr ""
 
 #: cobc/ppparse.y:176
-#, fuzzy
 msgid "invalid partial replacing operand"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/ppparse.y:291
 msgid "directive comparison on different types"
 msgstr ""
 
 #: cobc/ppparse.y:359
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate DEFINE directive '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:366 cobc/ppparse.y:376
-#, fuzzy, c-format
+#, c-format
 msgid "invalid constant %s in DEFINE directive"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:474
 #, c-format
@@ -3969,34 +3922,31 @@ msgid "compiler flag '%s' unknown"
 msgstr ""
 
 #: cobc/ppparse.y:521
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s directive option '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:523
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s directive option"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:875 cobc/ppparse.y:884 cobc/ppparse.y:1294
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s directive"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:1366
-#, fuzzy
 msgid "LEAP-SECOND ON directive"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/ppparse.y:1475 cobc/ppparse.y:1507
-#, fuzzy
 msgid "invalid constant"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/reserved.c:4029
-#, fuzzy
 msgid "device name"
-msgstr "ÉÔÅö¤Ê¥Ë¡¼¥â¥Ë¥Ã¥¯¤Ç¤¹"
+msgstr ""
 
 #: cobc/reserved.c:4032
 msgid "switch name"
@@ -4026,9 +3976,9 @@ msgid "alias target '%s' is not a default reserved word"
 msgstr ""
 
 #: cobc/reserved.c:4738
-#, fuzzy, c-format
+#, c-format
 msgid "invalid system-name '%s'"
-msgstr "ÉÔÅö¤Ê¥·¥¹¥Æ¥àÌ¾¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/reserved.c:4902
 #, c-format
@@ -4036,19 +3986,17 @@ msgid "'%s' is a reserved word, but isn't supported"
 msgstr ""
 
 #: cobc/reserved.c:5005
-#, fuzzy, c-format
+#, c-format
 msgid "intrinsic function %s is unknown"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/reserved.c:5033
-#, fuzzy
 msgid "Intrinsic Function"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/reserved.c:5033 cobc/reserved.c:5266 cobc/reserved.c:5403
-#, fuzzy
 msgid "Implemented"
-msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/reserved.c:5033 cobc/typeck.c:1178
 msgid "Parameters"
@@ -4091,19 +4039,17 @@ msgid "Internal registers"
 msgstr ""
 
 #: cobc/reserved.c:5266
-#, fuzzy
 msgid "Definition"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/reserved.c:5354
-#, fuzzy, c-format
+#, c-format
 msgid "unknown system-name '%s'"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/reserved.c:5380
-#, fuzzy
 msgid "System names"
-msgstr "ÉÔÅö¤Ê¥Ë¡¼¥â¥Ë¥Ã¥¯¤Ç¤¹"
+msgstr ""
 
 #: cobc/reserved.c:5403
 msgid "Reserved Words"
@@ -4127,9 +4073,9 @@ msgid "separator period in Area A"
 msgstr ""
 
 #: cobc/scanner.l:1096
-#, fuzzy, c-format
+#, c-format
 msgid "a constant may not be used here - '%s'"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/scanner.l:1170
 msgid "ignoring redundant ."
@@ -4141,34 +4087,33 @@ msgid "invalid symbol '%s' - skipping word"
 msgstr ""
 
 #: cobc/scanner.l:1323
-#, fuzzy
 msgid "invalid national literal"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1327 cobc/tree.c:2822
-#, fuzzy, c-format
+#, c-format
 msgid "invalid literal: '%s'"
-msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1329
-#, fuzzy, c-format
+#, c-format
 msgid "invalid hexadecimal literal: '%s'"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1331 cobc/tree.c:1803
-#, fuzzy, c-format
+#, c-format
 msgid "invalid numeric literal: '%s'"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1333
-#, fuzzy, c-format
+#, c-format
 msgid "invalid floating-point literal: '%s'"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1335 cobc/scanner.l:1337
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s literal: '%s'"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1365
 #, c-format
@@ -4189,9 +4134,9 @@ msgid "invalid character '%c' in sequence of symbolic EBCDIC characters"
 msgstr ""
 
 #: cobc/scanner.l:1470
-#, fuzzy, c-format
+#, c-format
 msgid "literal length exceeds %u characters"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/scanner.l:1485
 #, c-format
@@ -4199,19 +4144,16 @@ msgid "missing terminating %c character"
 msgstr ""
 
 #: cobc/scanner.l:1502 cobc/scanner.l:1569 cobc/scanner.l:1868
-#, fuzzy
 msgid "zero-length literal"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1505
-#, fuzzy
 msgid "national literal has zero length; a SPACE will be assumed"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1506
-#, fuzzy
 msgid "alphanumeric literal has zero length; a SPACE will be assumed"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1519
 msgid "UTF-8 literal"
@@ -4219,91 +4161,82 @@ msgstr ""
 
 #: cobc/scanner.l:1536 cobc/scanner.l:1537 cobc/scanner.l:1541
 #: cobc/scanner.l:1624
-#, fuzzy
 msgid "national literal"
-msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1540
-#, fuzzy
 msgid "national-character literal"
-msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1571
-#, fuzzy
 msgid "hexadecimal literal has zero length; X'00' will be assumed"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1575 cobc/scanner.l:1601
-#, fuzzy
 msgid "hexadecimal-boolean literal"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1579 cobc/scanner.l:1619
-#, fuzzy
 msgid "hexadecimal-national literal"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/scanner.l:1609 cobc/scanner.l:1629 cobc/scanner.l:1744
 #: cobc/scanner.l:1798 cobc/scanner.l:1893 cobc/scanner.l:1963
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %lu exceeds %u characters"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/scanner.l:1651 cobc/scanner.l:1680 cobc/scanner.l:1813
 #: cobc/scanner.l:1910 cobc/scanner.l:1974
-#, fuzzy, c-format
+#, c-format
 msgid "literal contains invalid character '%c'"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1704
-#, fuzzy, c-format
+#, c-format
 msgid "literal does not have an even number of digits"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/scanner.l:1735 cobc/scanner.l:1788
-#, fuzzy, c-format
+#, c-format
 msgid "%s literals must contain at least one character"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1775 cobc/scanner.l:1878 cobc/scanner.l:1952
-#, fuzzy
 msgid "ACUCOBOL numeric literal"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1829 cobc/scanner.l:1922 cobc/scanner.l:1985
-#, fuzzy, c-format
+#, c-format
 msgid "literal exceeds limit %u"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1863
-#, fuzzy
 msgid "numeric boolean literal"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1870
-#, fuzzy
 msgid "boolean literal has zero length; B'0' will be assumed"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:1946
-#, fuzzy
 msgid "HP COBOL octal literal"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:2059
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %lu exceeds maximum of %u digits"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/scanner.l:2065
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %lu exceeds %u digits"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/scanner.l:2177 cobc/tree.c:3888
-#, fuzzy, c-format
+#, c-format
 msgid "significand has more than %d digits"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/scanner.l:2182
 #, c-format
@@ -4336,24 +4269,24 @@ msgid "exponent of 0 must be positive"
 msgstr ""
 
 #: cobc/scanner.l:2399
-#, fuzzy, c-format
+#, c-format
 msgid "invalid CONSTANT: %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:2409
-#, fuzzy, c-format
+#, c-format
 msgid "invalid alphanumeric CONSTANT: %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:2413
-#, fuzzy, c-format
+#, c-format
 msgid "empty alphanumeric CONSTANT: %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:2430 cobc/scanner.l:2438 cobc/scanner.l:2443
-#, fuzzy, c-format
+#, c-format
 msgid "invalid numeric CONSTANT: %s"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/scanner.l:2522 cobc/scanner.l:2549
 #, c-format
@@ -4370,28 +4303,28 @@ msgid "you may want MAKESYN instead"
 msgstr ""
 
 #: cobc/scanner.l:2552
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a reserved word"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/scanner.l:2553
 msgid "you may want ADDSYN or OVERRIDE instead"
 msgstr ""
 
 #: cobc/tree.c:392
-#, fuzzy, c-format
+#, c-format
 msgid "%s clause is required for file '%s'"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:396
-#, fuzzy, c-format
+#, c-format
 msgid "%s clause is invalid for file '%s' (file type)"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:400
-#, fuzzy, c-format
+#, c-format
 msgid "%s clause is invalid for file '%s'"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:427
 #, c-format
@@ -4413,29 +4346,28 @@ msgid "internal error node"
 msgstr ""
 
 #: cobc/tree.c:561
-#, fuzzy
 msgid "unknown constant"
-msgstr "¤½¤Î¤è¤¦¤ÊÊ¸¤Ï¤¢¤ê¤Þ¤»¤ó `%s'"
+msgstr ""
 
 #: cobc/tree.c:572
-#, fuzzy, c-format
+#, c-format
 msgid "literal \"%s\""
-msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/tree.c:969
-#, fuzzy, c-format
+#, c-format
 msgid "invalid date/time function: '%d'"
-msgstr "ÉÔÅö¤Ê PICTURE ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:1001
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has invalid date/time format"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:1008
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has format in variable"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:1488
 #, c-format
@@ -4443,49 +4375,47 @@ msgid "unknown tree tag: %d, category: %d"
 msgstr ""
 
 #: cobc/tree.c:1590
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected numeric USAGE: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:1604
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected category: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:1814
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %d exceeds maximum of %d digits"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/tree.c:1819
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %d exceeds %d digits"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/tree.c:1868 cobc/tree.c:1880 cobc/tree.c:1937 cobc/tree.c:1987
-#, fuzzy, c-format
+#, c-format
 msgid "numeric literal '%s' exceeds limit '%s'"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/tree.c:2676
-#, fuzzy
 msgid "invalid LOCALE literal"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/tree.c:2803
-#, fuzzy
 msgid "only literals with the same category can be concatenated"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:2811
-#, fuzzy
-msgid "only alphanumeric, utf-8, national or boolean literals may be concatenated"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgid ""
+"only alphanumeric, utf-8, national or boolean literals may be concatenated"
+msgstr ""
 
 #: cobc/tree.c:2823
-#, fuzzy, c-format
+#, c-format
 msgid "literal length %d exceeds %d characters"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/tree.c:3103
 msgid "B, 0 or /"
@@ -4557,14 +4487,13 @@ msgid "%s may only occur once in a PICTURE string"
 msgstr ""
 
 #: cobc/tree.c:3178 cobc/tree.c:3570
-#, fuzzy, c-format
+#, c-format
 msgid "%s cannot follow %s"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:3181
-#, fuzzy
 msgid "invalid PICTURE string detected"
-msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
+msgstr ""
 
 #: cobc/tree.c:3299
 msgid "number or constant in parentheses is not an unsigned integer"
@@ -4592,14 +4521,14 @@ msgid "parentheses must contain an unsigned integer"
 msgstr ""
 
 #: cobc/tree.c:3409
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a constant-name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:3422
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an unsigned positive integer"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:3479
 msgid "missing PICTURE string"
@@ -4638,33 +4567,37 @@ msgid "cannot have both Z and * in PICTURE string"
 msgstr ""
 
 #: cobc/tree.c:3808
-#, fuzzy, c-format
+#, c-format
 msgid "invalid PICTURE character '%c'"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:3841
 #, c-format
-msgid "PICTURE string may not contain more than %d characters; contains %d characters"
+msgid ""
+"PICTURE string may not contain more than %d characters; contains %d "
+"characters"
 msgstr ""
 
 #: cobc/tree.c:3846
-msgid "PICTURE string must contain at least one of the set A, N, U, X, Z, 1, 9 and *; or at least two of the set +, - and the currency symbol"
+msgid ""
+"PICTURE string must contain at least one of the set A, N, U, X, Z, 1, 9 and "
+"*; or at least two of the set +, - and the currency symbol"
 msgstr ""
 
 #: cobc/tree.c:3873
-#, fuzzy, c-format
+#, c-format
 msgid "numeric field cannot be larger than %d digits"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:4333
-#, fuzzy, c-format
+#, c-format
 msgid "needs PICTURE clause for SUM %s"
-msgstr "`%s' ¤Ë¤Ï PICTURE ¶ç¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:4340
-#, fuzzy, c-format
+#, c-format
 msgid "non-numeric PICTURE clause for SUM %s"
-msgstr "`%s' ¤Ë¤Ï PICTURE ¶ç¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:4412 cobc/tree.c:4425
 #, c-format
@@ -4697,13 +4630,15 @@ msgid "maximum keys (%d/%d) exceeded for file '%s'"
 msgstr ""
 
 #: cobc/tree.c:4695 cobc/tree.c:4718
-#, fuzzy, c-format
+#, c-format
 msgid "invalid KEY item '%s', not in file '%s'"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/tree.c:4729
 #, c-format
-msgid "minimal record length %d can not hold the key item '%s'; needs to be at least %d"
+msgid ""
+"minimal record length %d can not hold the key item '%s'; needs to be at "
+"least %d"
 msgstr ""
 
 #: cobc/tree.c:4764
@@ -4712,40 +4647,39 @@ msgid "missing file description for %s"
 msgstr ""
 
 #: cobc/tree.c:4813
-#, fuzzy, c-format
+#, c-format
 msgid "size of record '%s' (%d) smaller than minimum of file '%s' (%d)"
-msgstr "`%s' ¤Î¥µ¥¤¥º¤¬ `%s' ¤Î¥µ¥¤¥º¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/tree.c:4816 cobc/tree.c:4833
 msgid "file size adjusted"
 msgstr ""
 
 #: cobc/tree.c:4828
-#, fuzzy, c-format
+#, c-format
 msgid "size of record '%s' (%d) larger than maximum of file '%s' (%d)"
-msgstr "`%s' ¤Î¥µ¥¤¥º¤¬ `%s' ¤Î¥µ¥¤¥º¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/tree.c:4861
 msgid "RECORD VARYING specified without limits, but implied limits are equal"
 msgstr ""
 
 #: cobc/tree.c:4863
-#, fuzzy, c-format
-#| msgid "%s ignored"
+#, c-format
 msgid "%s clause ignored"
-msgstr "%s ¤òÌµ»ë¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/tree.c:4958 cobc/typeck.c:8128 cobc/typeck.c:15186 cobc/typeck.c:15238
 #: cobc/typeck.c:15275 libcob/fileio.c:4724 libcob/screenio.c:4613
 #: libcob/screenio.c:4639
-#, fuzzy, c-format
+#, c-format
 msgid "runtime is not configured to support %s"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:5474
-#, fuzzy, c-format
+#, c-format
 msgid "literal '%.38s' is longer than '%s'"
-msgstr "`%s' ¤Î¥µ¥¤¥º¤¬ `%s' ¤Î¥µ¥¤¥º¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/tree.c:5478
 #, c-format
@@ -4778,9 +4712,9 @@ msgid "unsigned '%s' may always be %s %s"
 msgstr ""
 
 #: cobc/tree.c:5726 cobc/tree.c:5756
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' may not be %s %s"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:5738 cobc/tree.c:5768
 #, c-format
@@ -4788,9 +4722,8 @@ msgid "'%s' may always be %s %s"
 msgstr ""
 
 #: cobc/tree.c:5917
-#, fuzzy
 msgid "divide by constant ZERO"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:6001 cobc/tree.c:6008
 #, c-format
@@ -4798,18 +4731,18 @@ msgid "%s should be COMP-X/COMP-5 for logical operator"
 msgstr ""
 
 #: cobc/tree.c:6283
-#, fuzzy, c-format
+#, c-format
 msgid "invalid expression: %s %s %s"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:6286
 msgid "invalid expression: boolean expected with logical operator"
 msgstr ""
 
 #: cobc/tree.c:6330
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected operator: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:6341
 #, c-format
@@ -4830,9 +4763,8 @@ msgid "expression is always FALSE"
 msgstr ""
 
 #: cobc/tree.c:6588
-#, fuzzy
 msgid "invalid file name reference"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:6596
 #, c-format
@@ -4879,9 +4811,9 @@ msgstr ""
 #: cobc/tree.c:6976 cobc/tree.c:7158 cobc/tree.c:7233 cobc/tree.c:7239
 #: cobc/tree.c:7247 cobc/tree.c:7255 cobc/tree.c:7277 cobc/tree.c:7287
 #: cobc/tree.c:7292
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has invalid argument"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:6978
 #, c-format
@@ -4889,34 +4821,34 @@ msgid "either all arguments or none should be of type %s"
 msgstr ""
 
 #: cobc/tree.c:7010 cobc/tree.c:7016 cobc/tree.c:7057 cobc/tree.c:7063
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has invalid reference modification"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:7027 cobc/tree.c:7344
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' unknown"
-msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:7031
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' is not implemented"
-msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:7037 cobc/tree.c:7044 cobc/tree.c:7329
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has wrong number of arguments"
-msgstr "WHEN ¶ç¤Î°ú¿ô¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: cobc/tree.c:7051
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' cannot have reference modification"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/tree.c:7335
-#, fuzzy, c-format
+#, c-format
 msgid "FUNCTION '%s' has invalid first argument"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:590
 #, c-format
@@ -4924,29 +4856,29 @@ msgid "%s should be COMP-5/COMP-X for logical operator"
 msgstr ""
 
 #: cobc/typeck.c:856
-#, fuzzy, c-format
+#, c-format
 msgid "%s item not allowed here: '%s'"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:898
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a group name"
-msgstr "`%s' ¤Ï½¸ÃÄ¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:921
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a numeric name"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:944
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a numeric or numeric-edited name"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¡¢¤â¤·¤¯¤Ï¿ô»úÊÔ½¸¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:1043
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an integer"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:1047
 msgid "positive numeric integer is required here"
@@ -4971,14 +4903,14 @@ msgid "ON/OFF usage requires a SWITCH name"
 msgstr ""
 
 #: cobc/typeck.c:2126
-#, fuzzy, c-format
+#, c-format
 msgid "word length exceeds maximum of %d characters: '%s'"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/typeck.c:2129
-#, fuzzy, c-format
+#, c-format
 msgid "word length exceeds %d characters: '%s'"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: cobc/typeck.c:2206
 #, c-format
@@ -4991,19 +4923,19 @@ msgid "subscript missing for '%s' - defaulting to 1"
 msgstr ""
 
 #: cobc/typeck.c:2355 cobc/typeck.c:2546 cobc/typeck.c:2746
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be subscripted"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2359 cobc/typeck.c:2750
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' requires one subscript"
-msgstr "`%s' ¤Ï 1 ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:2362 cobc/typeck.c:2753
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' requires %d subscripts"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:2380
 #, c-format
@@ -5011,21 +4943,21 @@ msgid "'%s' (accessed by '%s')"
 msgstr ""
 
 #: cobc/typeck.c:2399 cobc/typeck.c:4987
-#, fuzzy, c-format
+#, c-format
 msgid "%s may not be reference modified"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2437 cobc/typeck.c:2442 cobc/typeck.c:2466
 #: libcob/common.c:4477 libcob/common.c:4521
-#, fuzzy, c-format
+#, c-format
 msgid "length of '%s' out of bounds: %d"
-msgstr "'%s' ¤ÎÄ¹¤µ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: cobc/typeck.c:2453 cobc/typeck.c:2462 libcob/common.c:4462
 #: libcob/common.c:4513
-#, fuzzy, c-format
+#, c-format
 msgid "offset of '%s' out of bounds: %d"
-msgstr "'%s' ¤Î³«»Ï°ÌÃÖ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: cobc/typeck.c:2458
 msgid "suspicious reference-modification: always using max. position"
@@ -5036,39 +4968,35 @@ msgid "suspicious reference-modification: always using max. length"
 msgstr ""
 
 #: cobc/typeck.c:2615
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' has no OCCURS clause"
-msgstr "`%s' ¤Ï PICTURE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2694 libcob/common.c:4427 libcob/common.c:4438
-#, fuzzy, c-format
+#, c-format
 msgid "subscript of '%s' out of bounds: %d"
-msgstr "'%s' ¤ÎÅº»ú¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: cobc/typeck.c:2812 cobc/typeck.c:2891
-#, fuzzy
 msgid "reference modification not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2826 cobc/typeck.c:2917
-#, fuzzy
 msgid "88 level item not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2830 cobc/typeck.c:2921 cobc/typeck.c:2929 cobc/typeck.c:2991
-#, fuzzy
 msgid "variable length item not allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2859
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' has not been DEFINEd"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2895
-#, fuzzy
 msgid "only field names allowed here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:2906
 #, c-format
@@ -5076,23 +5004,23 @@ msgid "VALUE of '%s': %s target '%s' is invalid"
 msgstr ""
 
 #: cobc/typeck.c:2908 cobc/typeck.c:2974
-msgid "target must be in FILE SECTION or LINKAGE SECTION or have the EXTERNAL clause"
+msgid ""
+"target must be in FILE SECTION or LINKAGE SECTION or have the EXTERNAL clause"
 msgstr ""
 
 #: cobc/typeck.c:2964 cobc/typeck.c:2973
-#, fuzzy, c-format
+#, c-format
 msgid "VALUE of '%s': %s target is invalid"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:2966
-#, fuzzy
 msgid "no previous data-item found"
-msgstr "¥ì¥Ù¥ë %02d ¤Î¥Ç¡¼¥¿¹àÌÜ¤¬Á°¤Ë¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:3130 cobc/typeck.c:4963
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot be BASED/EXTERNAL"
-msgstr "`%s' ¤Ï BLANK WHEN ZERO ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:3135
 #, c-format
@@ -5100,9 +5028,9 @@ msgid "'%s' is not in WORKING-STORAGE SECTION"
 msgstr ""
 
 #: cobc/typeck.c:3142 cobc/typeck.c:4960
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' not level 01 or 77"
-msgstr "`%s' ¤Ï¥ì¥Ù¥ë 01 ¤« 77 ¤Ç¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:3145 cobc/typeck.c:3180 cobc/typeck.c:4966
 #, c-format
@@ -5110,9 +5038,9 @@ msgid "'%s' REDEFINES field not allowed here"
 msgstr ""
 
 #: cobc/typeck.c:3165 cobc/typeck.c:8876
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate USING BY REFERENCE item '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:3193
 #, c-format
@@ -5120,18 +5048,20 @@ msgid "'%s' USING item duplicates RETURNING item"
 msgstr ""
 
 #: cobc/typeck.c:3268
-#, fuzzy, c-format
+#, c-format
 msgid "prototype and definition of '%s' do not match"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:3389 cobc/typeck.c:3486
 #, c-format
-msgid "parameters #%d ('%s' in the definition and '%s' in the prototype) differ"
+msgid ""
+"parameters #%d ('%s' in the definition and '%s' in the prototype) differ"
 msgstr ""
 
 #: cobc/typeck.c:3393
 #, c-format
-msgid "returning items ('%s' in the definition and '%s' in the prototype) differ"
+msgid ""
+"returning items ('%s' in the definition and '%s' in the prototype) differ"
 msgstr ""
 
 #: cobc/typeck.c:3429
@@ -5143,9 +5073,8 @@ msgid "definition is a function but the prototype is a program"
 msgstr ""
 
 #: cobc/typeck.c:3496
-#, fuzzy
 msgid "number of parameters differ"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:3506
 msgid "definition has a RETURNING item but prototype does not"
@@ -5156,9 +5085,9 @@ msgid "definition does not have a RETURNING item but prototype does"
 msgstr ""
 
 #: cobc/typeck.c:3560
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected tree tag: %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:3584
 #, c-format
@@ -5205,48 +5134,45 @@ msgid "the RETURNING item is of a fixed size, not ANY LENGTH"
 msgstr ""
 
 #: cobc/typeck.c:3758
-#, fuzzy, c-format
+#, c-format
 msgid "RETURNING item %s is not a valid type"
-msgstr "`%s' ¤Î¸µ¤ÎÄêµÁ¤Ë¤Ï OCCURS ¤òÉÕ¤±¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:3764
-#, fuzzy
 msgid "unexpected RETURNING item"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:3767
 msgid "expecting a RETURNING item, but none provided"
 msgstr ""
 
 #: cobc/typeck.c:4091
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate character values in alphabet '%s': %s"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/typeck.c:4096
-#, fuzzy, c-format
+#, c-format
 msgid "invalid character values in alphabet '%s', starting at position %d"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/typeck.c:4198
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate character values in class '%s'"
-msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
+msgstr ""
 
 #: cobc/typeck.c:4227
-#, fuzzy
 msgid "invalid ALPHABET name"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4256
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a locale name"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4410
-#, fuzzy
 msgid "invalid RECORD DEPENDING item"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4415
 msgid "RECORD DEPENDING must reference a data-item"
@@ -5254,13 +5180,15 @@ msgstr ""
 
 #: cobc/typeck.c:4438
 #, c-format
-msgid "RECORD DEPENDING item '%s' should be defined in WORKING-STORAGE, LOCAL-STORAGE or LINKAGE SECTION"
+msgid ""
+"RECORD DEPENDING item '%s' should be defined in WORKING-STORAGE, LOCAL-"
+"STORAGE or LINKAGE SECTION"
 msgstr ""
 
 #: cobc/typeck.c:4451
-#, fuzzy, c-format
+#, c-format
 msgid "file %s: RELATIVE KEY %s is not numeric"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4460
 #, c-format
@@ -5288,13 +5216,14 @@ msgid "file %s: RELATIVE KEY %s declared outside WORKING-STORAGE"
 msgstr ""
 
 #: cobc/typeck.c:4509 cobc/typeck.c:8833
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a valid data name"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4516
 #, c-format
-msgid "CRT STATUS item '%s' should be defined in WORKING-STORAGE or LOCAL-STORAGE"
+msgid ""
+"CRT STATUS item '%s' should be defined in WORKING-STORAGE or LOCAL-STORAGE"
 msgstr ""
 
 #: cobc/typeck.c:4522
@@ -5308,9 +5237,9 @@ msgid "'%s' CRT STATUS must be 3 or 4 characters long"
 msgstr ""
 
 #: cobc/typeck.c:4550
-#, fuzzy, c-format
+#, c-format
 msgid "FILE STATUS '%s' is not a field"
-msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4562
 #, c-format
@@ -5319,18 +5248,20 @@ msgstr ""
 
 #: cobc/typeck.c:4567
 #, c-format
-msgid "FILE STATUS '%s' is a numeric field, but I-O status codes are not numeric in general"
+msgid ""
+"FILE STATUS '%s' is a numeric field, but I-O status codes are not numeric in "
+"general"
 msgstr ""
 
 #: cobc/typeck.c:4571
-#, fuzzy, c-format
+#, c-format
 msgid "FILE STATUS '%s' must be an alphanumeric or numeric field"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¡¢¤â¤·¤¯¤Ï¿ô»úÊÔ½¸¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4578
-#, fuzzy, c-format
+#, c-format
 msgid "FILE STATUS '%s' must be USAGE DISPLAY"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4585
 #, c-format
@@ -5357,9 +5288,9 @@ msgid "ASSIGN variable"
 msgstr ""
 
 #: cobc/typeck.c:4708
-#, fuzzy, c-format
+#, c-format
 msgid "ASSIGN data item '%s' is invalid"
-msgstr "¥°¥ë¡¼¥×¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4773
 #, c-format
@@ -5367,19 +5298,19 @@ msgid "'%s' CURSOR must be 4 or 6 characters long"
 msgstr ""
 
 #: cobc/typeck.c:4844
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have nested OCCURS DEPENDING"
-msgstr "`%s' ¤Ï OCCURS DEPENDING ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4858
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' OCCURS DEPENDING ON field item invalid here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4868
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' cannot have OCCURS DEPENDING because of '%s'"
-msgstr "`%s' ¤Ï OCCURS DEPENDING ¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4880
 #, c-format
@@ -5392,59 +5323,57 @@ msgid "PASSWORD '%s' for EXTERNAL file '%s' must have EXTERNAL attribute"
 msgstr ""
 
 #: cobc/typeck.c:4932
-#, fuzzy, c-format
+#, c-format
 msgid "duplicate APPLY COMMIT target: '%s'"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4946
-#, fuzzy
 msgid "APPLY COMMIT statement invalid for SORT file"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4949
-#, fuzzy
 msgid "APPLY COMMIT statement invalid for REPORT file"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:4956
 #, c-format
-msgid "APPLY COMMIT item '%s' should be defined in WORKING-STORAGE or LOCAL-STORAGE"
+msgid ""
+"APPLY COMMIT item '%s' should be defined in WORKING-STORAGE or LOCAL-STORAGE"
 msgstr ""
 
 #: cobc/typeck.c:4970
-#, fuzzy, c-format
+#, c-format
 msgid "item not allowed here: '%s'"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:4983
-#, fuzzy, c-format
+#, c-format
 msgid "%s may not be subscripted"
-msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5047
-#, fuzzy, c-format
+#, c-format
 msgid "DEBUGGING target invalid: '%s'"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5053
-#, fuzzy, c-format
+#, c-format
 msgid "DEBUGGING target already specified with ALL PROCEDURES: '%s'"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5073
-#, fuzzy
 msgid "DEBUGGING target"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5080
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a valid DEBUGGING target"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5126 cobc/typeck.c:5134
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not in DECLARATIVES"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5148
 #, c-format
@@ -5457,9 +5386,9 @@ msgid "GO TO paragraph '%s' which is defined in another SECTION"
 msgstr ""
 
 #: cobc/typeck.c:5172
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a procedure name"
-msgstr "`%s' ¤Ï¼êÂ³¤­Ì¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5207
 #, c-format
@@ -5467,14 +5396,14 @@ msgid "%s and %s are not in the same SECTION"
 msgstr ""
 
 #: cobc/typeck.c:5212
-#, fuzzy, c-format
+#, c-format
 msgid "%s is defined before %s"
-msgstr "`%s' ¤Ï¤³¤³¤ÇÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/typeck.c:5254
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY LENGTH item must be a formal parameter"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5302
 #, c-format
@@ -5482,29 +5411,26 @@ msgid "LINKAGE item '%s' is not a PROCEDURE USING parameter"
 msgstr ""
 
 #: cobc/typeck.c:5358
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an alterable paragraph"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:5852
-#, fuzzy
 msgid "invalid expression: unfinished expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:5858 cobc/typeck.c:5865
-#, fuzzy
 msgid "invalid expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:5990 cobc/typeck.c:5994
-#, fuzzy, c-format
+#, c-format
 msgid "suggest parentheses around %s within %s"
-msgstr "OR ¤ËÎÙÀÜ¤¹¤ë AND ¤Ë¤Ï³ç¸Ì¤¬¿ä¾©¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:6003
-#, fuzzy
 msgid "invalid conditional expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:6120
 #, c-format
@@ -5512,7 +5438,9 @@ msgid "internal decimal structure size exceeded: %d"
 msgstr ""
 
 #: cobc/typeck.c:6123
-msgid "Try to minimize the number of parentheses or split into multiple computations."
+msgid ""
+"Try to minimize the number of parentheses or split into multiple "
+"computations."
 msgstr ""
 
 #: cobc/typeck.c:6147
@@ -5525,9 +5453,9 @@ msgid "precision of result may change with arithmetic-osvs"
 msgstr ""
 
 #: cobc/typeck.c:6268
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected operation: %c (%d)"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:6273
 #, c-format
@@ -5535,29 +5463,24 @@ msgid "%s operator may be misplaced"
 msgstr ""
 
 #: cobc/typeck.c:6349
-#, fuzzy
 msgid "unexpected constant expansion"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:7106 cobc/typeck.c:11656 cobc/typeck.c:11661
-#, fuzzy
 msgid "alphanumeric value is expected"
-msgstr "Ê¸»úÎó¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:7109 cobc/typeck.c:11651
-#, fuzzy
 msgid "numeric value is expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:7203
-#, fuzzy
 msgid "invalid expression: condition expected"
-msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
+msgstr ""
 
 #: cobc/typeck.c:7271
-#, fuzzy
 msgid "incomplete expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:7312
 #, c-format
@@ -5573,48 +5496,43 @@ msgid "no items to ACCEPT found"
 msgstr ""
 
 #: cobc/typeck.c:7870
-#, fuzzy
 msgid "no items to DISPLAY found"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/typeck.c:7981
 msgid "cannot specify figurative constant ZERO in AT clause"
 msgstr ""
 
 #: cobc/typeck.c:7985
-#, fuzzy
 msgid "value in AT clause is not numeric"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:7991
-#, fuzzy
 msgid "value in AT clause must have 4 or 6 digits"
-msgstr "18 ·å¤ò±Û¤¨¤ë¿ô»ú¹àÌÜ¤Ïµö¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8168
-#, fuzzy
 msgid "invalid PROMPT literal"
-msgstr "ÉÔÅö¤Ê X Äê¿ô¤Ç¤¹: %s"
+msgstr ""
 
 #: cobc/typeck.c:8173
-#, fuzzy
 msgid "invalid PROMPT identifier"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8465
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an input device"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8492 cobc/typeck.c:9708
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not defined in SPECIAL-NAMES"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8497
-#, fuzzy, c-format
+#, c-format
 msgid "invalid input device '%s'"
-msgstr "`%s' ¤ÏÉÔÅö¤ÊÆþÎÏ¥¹¥È¥ê¡¼¥à¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8502 cobc/typeck.c:9712
 #, c-format
@@ -5622,14 +5540,13 @@ msgid "unknown device '%s'; it may exist in another dialect"
 msgstr ""
 
 #: cobc/typeck.c:8505 cobc/typeck.c:9715
-#, fuzzy, c-format
+#, c-format
 msgid "unknown device '%s'; not defined in SPECIAL-NAMES"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8524
-#, fuzzy
 msgid "target of RETURNING is not a data pointer"
-msgstr "SET ½ÐÍè¤ë¤Î¤Ï INDEXED ¤« POINTER ¤À¤±¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8551 cobc/typeck.c:13410 cobc/typeck.c:13479
 #: cobc/typeck.c:13547
@@ -5638,9 +5555,8 @@ msgid "cannot change address of '%s', which is not BASED or a LINKAGE item"
 msgstr ""
 
 #: cobc/typeck.c:8557
-#, fuzzy
 msgid "target of ALLOCATE must have BASED clause"
-msgstr "SET ½ÐÍè¤ë¤Î¤Ï INDEXED ¤« POINTER ¤À¤±¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8591 cobc/typeck.c:9023
 msgid "amount must be specified as a numeric expression"
@@ -5655,9 +5571,8 @@ msgid "only alphanumeric FUNCTION types are allowed here"
 msgstr ""
 
 #: cobc/typeck.c:8675
-#, fuzzy
 msgid "invalid RETURNING field"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8694
 msgid "STDCALL not available on this platform"
@@ -5677,42 +5592,40 @@ msgid "HANDLE must be either a generic or a THREAD HANDLE"
 msgstr ""
 
 #: cobc/typeck.c:8726
-#, fuzzy
 msgid "numeric literal is negative"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8805
-#, fuzzy
 msgid "numeric literal exceeds size limits"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8820
-#, fuzzy, c-format
+#, c-format
 msgid "figurative constant %s invalid here"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8840
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not a 01 or 77 level item"
-msgstr "`%s' ¤Ï¥ì¥Ù¥ë 01 ¤« 77 ¤Ç¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8856
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' ANY LENGTH item not passed BY REFERENCE"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:8909 cobc/typeck.c:8914
-#, fuzzy, c-format
+#, c-format
 msgid "wrong number of CALL parameters for '%s', %d given, %d expected"
-msgstr "WHEN ¶ç¤Î°ú¿ô¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:8981 cobc/typeck.c:9055 cobc/typeck.c:9059 cobc/typeck.c:9095
 #: cobc/typeck.c:12703 cobc/typeck.c:12863 cobc/typeck.c:13052
 #: cobc/typeck.c:13056 cobc/typeck.c:14012 cobc/typeck.c:14345
 #: cobc/typeck.c:14348
-#, fuzzy, c-format
+#, c-format
 msgid "%s not allowed on %s files"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:9172
 msgid "positions cannot be specified for main windows"
@@ -5728,49 +5641,43 @@ msgid "'%s' is an invalid type for DISPLAY operand"
 msgstr ""
 
 #: cobc/typeck.c:9329
-#, fuzzy
 msgid "invalid type for DISPLAY operand"
-msgstr "%s: Àá `%s':\n"
+msgstr ""
 
 #: cobc/typeck.c:9668 cobc/typeck.c:9701
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an output device"
-msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:9800
-#, fuzzy
 msgid "invalid use of 88 level in WHEN expression"
-msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:9861
-#, fuzzy
 msgid "wrong number of WHEN parameters"
-msgstr "WHEN ¶ç¤Î°ú¿ô¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:9983 cobc/typeck.c:9995
-#, fuzzy, c-format
+#, c-format
 msgid "target %d of FREE is not a BASED data item"
-msgstr "SET ½ÐÍè¤ë¤Î¤Ï INDEXED ¤« POINTER ¤À¤±¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10001
-#, fuzzy, c-format
+#, c-format
 msgid "target %d of FREE must be a data pointer"
-msgstr "SET ½ÐÍè¤ë¤Î¤Ï INDEXED ¤« POINTER ¤À¤±¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10015
-#, fuzzy
 msgid "GO TO without procedure-name"
-msgstr "GO TO ¤ËÊ£¿ô¤Î¼êÂ³¤­Ì¾¤¬»ØÄê¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10023
-#, fuzzy
 msgid "GO TO with multiple procedure-names"
-msgstr "GO TO ¤ËÊ£¿ô¤Î¼êÂ³¤­Ì¾¤¬»ØÄê¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10088
-#, fuzzy
 msgid "invalid INITIALIZE statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10193 cobc/typeck.c:10196
 #, c-format
@@ -5778,49 +5685,49 @@ msgid "%s operands differ in size"
 msgstr ""
 
 #: cobc/typeck.c:10226
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected clause %d"
-msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10301 cobc/typeck.c:10312 cobc/typeck.c:10323
 #: cobc/typeck.c:10334
-#, fuzzy, c-format
+#, c-format
 msgid "data name expected before %s"
-msgstr "ALL ¤ÎÁ°¤Ë¥Ç¡¼¥¿Ì¾¤¬É¬Í×¤Ç¤¹<"
+msgstr ""
 
 #: cobc/typeck.c:10344
-#, fuzzy, c-format
+#, c-format
 msgid "ALL, LEADING or TRAILING expected before '%s'"
-msgstr "`%s' ¤ÎÁ°¤Ë ALL ¤Þ¤¿¤Ï LEADING¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10354
 msgid "operand has wrong size"
 msgstr ""
 
 #: cobc/typeck.c:10448
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' defined here as PIC %s"
-msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/typeck.c:10452
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' defined here as a group of length %d"
-msgstr "`%s' ¤Ï¤³¤³¤ÇÂç¤­¤µ %d ¤Î¥°¥ë¡¼¥×¤È¤·¤ÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10458
-#, fuzzy, c-format
+#, c-format
 msgid "internal register '%s' defined as USAGE %s"
-msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/typeck.c:10461
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' defined here as USAGE %s"
-msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
+msgstr ""
 
 #: cobc/typeck.c:10486 cobc/typeck.c:10504
-#, fuzzy, c-format
+#, c-format
 msgid "value size is %d"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10500
 #, c-format
@@ -5828,18 +5735,16 @@ msgid "value is %s"
 msgstr ""
 
 #: cobc/typeck.c:10824
-#, fuzzy
 msgid "MOVE of figurative constant SPACE to numeric item"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10839
 msgid "MOVE of figurative constant QUOTE to numeric item"
 msgstr ""
 
 #: cobc/typeck.c:10844 cobc/typeck.c:10855
-#, fuzzy
 msgid "MOVE of figurative constant to numeric item"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:10936
 msgid "numeric literal in VALUE clause of numeric-edited item"
@@ -5850,14 +5755,12 @@ msgid "numeric move to ALPHABETIC"
 msgstr ""
 
 #: cobc/typeck.c:10978
-#, fuzzy
 msgid "data item not signed"
-msgstr "¥Ç¡¼¥¿¹àÌÜ¤ËÉä¹æ¤¬¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:10981
-#, fuzzy
 msgid "ignoring sign"
-msgstr "¥Þ¥¤¥Ê¥¹Éä¹æ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11381
 msgid "overlapping MOVE may occur and produce unpredictable results"
@@ -5868,59 +5771,49 @@ msgid "overlapping MOVE may produce unpredictable results"
 msgstr ""
 
 #: cobc/typeck.c:11593
-#, fuzzy
 msgid "invalid source for MOVE"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11614
 msgid "source is non-numeric - substituting zero"
 msgstr ""
 
 #: cobc/typeck.c:11620 cobc/typeck.c:11631
-#, fuzzy
 msgid "invalid VALUE clause"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11623 cobc/typeck.c:13622 cobc/typeck.c:13627
 #: cobc/typeck.c:13654 cobc/typeck.c:13659
-#, fuzzy
 msgid "invalid SET statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11625
-#, fuzzy
 msgid "invalid MOVE statement"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11632
-#, fuzzy
 msgid "literal exceeds data size"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11636
-#, fuzzy
 msgid "numeric literal exceeds data size"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11645
-#, fuzzy
 msgid "MOVE of non-integer to alphanumeric"
-msgstr "ÈóÀ°¿ô¤«¤é±Ñ¿ô»ú¹àÌÜ¤Ø¤Î MOVE ¤Ï½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:11666 cobc/typeck.c:11671
-#, fuzzy
 msgid "national value is expected"
-msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11676
-#, fuzzy
 msgid "value does not fit the picture string"
-msgstr "ÃÍ¤¬ PICTURE ¤Ë¹çÃ×¤·¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:11682
-#, fuzzy
 msgid "value size exceeds data size"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:11687
 msgid "sending field larger than receiving field"
@@ -5931,32 +5824,30 @@ msgid "some digits may be truncated"
 msgstr ""
 
 #: cobc/typeck.c:12566 cobc/typeck.c:12619
-#, fuzzy, c-format
+#, c-format
 msgid "invalid MOVE target: %s"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:12876
-#, fuzzy
 msgid "READ PREVIOUS not allowed for this file type"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:12884
 msgid "KEY ignored with sequential READ"
-msgstr "½çÆÉ¤ß¹þ¤ß¤Î READ ¤Ç¤¢¤ë¤¿¤á KEY ¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
+msgstr ""
 
 #: cobc/typeck.c:12980
-#, fuzzy
 msgid "figurative constants not allowed in FROM clause"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:12987
 msgid "literal in FROM clause must be alphanumeric, utf-8, national or boolean"
 msgstr ""
 
 #: cobc/typeck.c:13010 cobc/typeck.c:14305
-#, fuzzy, c-format
+#, c-format
 msgid "%s FILE requires a FROM clause"
-msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:13032 cobc/typeck.c:13116 cobc/typeck.c:14327
 #, c-format
@@ -5964,14 +5855,12 @@ msgid "%s subject does not refer to a record name"
 msgstr ""
 
 #: cobc/typeck.c:13122
-#, fuzzy
 msgid "RELEASE not allowed on this record item"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:13183 cobc/typeck.c:13209 cobc/typeck.c:13237
-#, fuzzy
 msgid "invalid SEARCH ALL condition"
-msgstr "SEARCH ALL ¤Î¾ò·ï¼°¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:13231
 msgid "SEARCH ALL requires comparision of KEY field"
@@ -6002,9 +5891,8 @@ msgid "SET target '%s' is not a POINTER for FCD-KEYDEF"
 msgstr ""
 
 #: cobc/typeck.c:13663
-#, fuzzy
 msgid "field does not have a FALSE clause"
-msgstr "REDEFINES ¤Ë´Þ¤Þ¤ì¤ë¹àÌÜ¤Ï VALUE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:13694
 msgid "THREAD-priority must be between 1 and 32767"
@@ -6019,28 +5907,26 @@ msgid "SET ATTRIBUTE subject does not refer to a screen item"
 msgstr ""
 
 #: cobc/typeck.c:13835 cobc/typeck.c:13875
-#, fuzzy, c-format
+#, c-format
 msgid "invalid %s parameter"
-msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:13940 cobc/typeck.c:13967 cobc/typeck.c:13987
-#, fuzzy
 msgid "invalid key item"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/typeck.c:14017
 msgid "LENGTH/SIZE clause only allowed on INDEXED files"
 msgstr ""
 
 #: cobc/typeck.c:14022
-#, fuzzy
 msgid "START not allowed with ACCESS MODE RANDOM"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14111 cobc/typeck.c:14117
-#, fuzzy, c-format
+#, c-format
 msgid "%s item '%s' must be an integer"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14121
 #, c-format
@@ -6048,18 +5934,17 @@ msgid "%s item '%s' may not have PICTURE with P in it"
 msgstr ""
 
 #: cobc/typeck.c:14137
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not an elementary item"
-msgstr "`%s' ¤Ï¥Õ¥¡¥¤¥ëÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14213
 msgid "STRING items must be all NATIONAL or none"
 msgstr ""
 
 #: cobc/typeck.c:14361
-#, fuzzy
 msgid "LOCK clause invalid here"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14606
 msgid "data item is not part of a report"
@@ -6070,9 +5955,9 @@ msgid "improper use of SUPPRESS PRINTING"
 msgstr ""
 
 #: cobc/typeck.c:14642
-#, fuzzy, c-format
+#, c-format
 msgid "%s must be alphanumeric or national"
-msgstr "`%s' ¤Ï¿ôÃÍ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14652
 #, c-format
@@ -6100,14 +5985,14 @@ msgid "STRING item '%s' must be USAGE DISPLAY or NATIONAL"
 msgstr ""
 
 #: cobc/typeck.c:14749
-#, fuzzy, c-format
+#, c-format
 msgid "%s must be USAGE DISPLAY or NATIONAL"
-msgstr "`%s' ¤Ï SPECIAL-NAMES ¤ÇÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14761
-#, fuzzy, c-format
+#, c-format
 msgid "%s must be an integer"
-msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14776 cobc/typeck.c:14782
 msgid "JSON/XML GENERATE receiving item"
@@ -6118,9 +6003,8 @@ msgid "JSON/XML GENERATE receiving item may not have JUSTIFIED clause"
 msgstr ""
 
 #: cobc/typeck.c:14867
-#, fuzzy
 msgid "JSON/XML GENERATE input record may not be reference modified"
-msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
+msgstr ""
 
 #: cobc/typeck.c:14873
 msgid "JSON/XML GENERATE input record may not have RENAMES clause"
@@ -6202,39 +6086,40 @@ msgid "  -Wadditional          additional warnings only raised with -Wall"
 msgstr ""
 
 #: cobc/warning.def:34
-#, fuzzy
 msgid "  -Wno-unfinished       do not warn if unfinished features are used"
-msgstr "ÇÑÍ×ÁÇ¤¬»È¤ï¤ì¤Æ¤¤¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgstr ""
 
 #: cobc/warning.def:37
-#, fuzzy
 msgid "  -Wno-pending          do not warn if pending features are used"
-msgstr "ÇÑÍ×ÁÇ¤¬»È¤ï¤ì¤Æ¤¤¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgstr ""
 
 #: cobc/warning.def:40
-msgid "  -Wno-repository-checks\tdo not warn/check for program/function/external signature mismatch"
+msgid ""
+"  -Wno-repository-checks\tdo not warn/check for program/function/external "
+"signature mismatch"
 msgstr ""
 
 #: cobc/warning.def:43
-msgid "  -Wno-ignored-error    do not warn about errors in code parts which are unreachable and so normally ignored"
+msgid ""
+"  -Wno-ignored-error    do not warn about errors in code parts which are "
+"unreachable and so normally ignored"
 msgstr ""
 
 #: cobc/warning.def:46
-#, fuzzy
 msgid "  -Wobsolete            warn if obsolete features are used"
-msgstr "ÇÑÍ×ÁÇ¤¬»È¤ï¤ì¤Æ¤¤¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgstr ""
 
 #: cobc/warning.def:49
-#, fuzzy
 msgid "  -Warchaic             warn if archaic features are used"
-msgstr "¸Å¤¤»ÅÍÍ¤¬»È¤ï¤ì¤Æ¤¤¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgstr ""
 
 #: cobc/warning.def:52
 msgid "  -Wredefinition        warn about non-referenced ambiguous data items"
 msgstr ""
 
 #: cobc/warning.def:55
-msgid "  -Wtruncate            warn about field truncation from constant assignments"
+msgid ""
+"  -Wtruncate            warn about field truncation from constant assignments"
 msgstr ""
 
 #: cobc/warning.def:58
@@ -6246,16 +6131,20 @@ msgid "  -Woverlap             warn about overlapping MOVE of items"
 msgstr ""
 
 #: cobc/warning.def:64
-msgid "  -Wpossible-overlap    warn about MOVE of items that may overlap depending on variables"
+msgid ""
+"  -Wpossible-overlap    warn about MOVE of items that may overlap depending "
+"on variables"
 msgstr ""
 
 #: cobc/warning.def:67
-#, fuzzy
-msgid "  -Wparentheses         warn if parentheses are omitted around AND within OR"
-msgstr "OR ¤È AND ¤¬³ç¸Ì¤Ê¤·¤ÇÊÂ¤ó¤Ç¤¤¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgid ""
+"  -Wparentheses         warn if parentheses are omitted around AND within OR"
+msgstr ""
 
 #: cobc/warning.def:70
-msgid "  -Wstrict-typing       warn strictly about type mismatch, even when same size"
+msgid ""
+"  -Wstrict-typing       warn strictly about type mismatch, even when same "
+"size"
 msgstr ""
 
 #: cobc/warning.def:73
@@ -6267,20 +6156,23 @@ msgid "  -Wimplicit-define     warn whenever data items are implicitly defined"
 msgstr ""
 
 #: cobc/warning.def:79
-msgid "  -Wno-corresponding    do not warn about CORRESPONDING with no matching items"
+msgid ""
+"  -Wno-corresponding    do not warn about CORRESPONDING with no matching "
+"items"
 msgstr ""
 
 #: cobc/warning.def:82
-#, fuzzy
 msgid "  -Winitial-value       warn if initial VALUE clause is ignored"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: cobc/warning.def:85
-msgid "  -Wprototypes          warn about missing FUNCTION prototypes/definitions"
+msgid ""
+"  -Wprototypes          warn about missing FUNCTION prototypes/definitions"
 msgstr ""
 
 #: cobc/warning.def:88
-msgid "  -Warithmetic-osvs     warn if arithmetic expression precision has changed"
+msgid ""
+"  -Warithmetic-osvs     warn if arithmetic expression precision has changed"
 msgstr ""
 
 #: cobc/warning.def:91
@@ -6288,26 +6180,31 @@ msgid "  -Wcall-params         warn about non 01/77 items for CALL parameters"
 msgstr ""
 
 #: cobc/warning.def:94
-msgid "  -Wconstant-expression  warn about expressions that always resolve to true/false"
+msgid ""
+"  -Wconstant-expression  warn about expressions that always resolve to true/"
+"false"
 msgstr ""
 
 #: cobc/warning.def:97
-msgid "  -Wconstant-numlit-expression\twarn about numeric expressions that always resolve to true/false"
+msgid ""
+"  -Wconstant-numlit-expression\twarn about numeric expressions that always "
+"resolve to true/false"
 msgstr ""
 
 #: cobc/warning.def:100
-msgid "  -Wlarger-01-redefines  warn about larger redefines allowed by COBOL standards"
+msgid ""
+"  -Wlarger-01-redefines  warn about larger redefines allowed by COBOL "
+"standards"
 msgstr ""
 
 #: cobc/warning.def:103
-#, fuzzy
-msgid "  -Wcolumn-overflow     warn about text after program-text area, FIXED format"
-msgstr "72 ·å¤ò±Û¤¨¤ë¥Æ¥­¥¹¥È¤ò·Ù¹ð¤¹¤ë"
+msgid ""
+"  -Wcolumn-overflow     warn about text after program-text area, FIXED format"
+msgstr ""
 
 #: cobc/warning.def:106
-#, fuzzy
 msgid "  -Wterminator          warn about lack of scope terminator END-XXX"
-msgstr "½ª»ßÉä(END-XXX)¤¬¤Ê¤±¤ì¤Ð·Ù¹ð¤¹¤ë"
+msgstr ""
 
 #: cobc/warning.def:109
 msgid "  -Wlinkage             warn about dangling LINKAGE items"
@@ -6326,11 +6223,15 @@ msgid "  -Wno-goto-section     do not warn about GO TO section-name"
 msgstr ""
 
 #: cobc/warning.def:121
-msgid "  -Wgoto-different-section\twarn about GO TO a praragraph defined in a different section"
+msgid ""
+"  -Wgoto-different-section\twarn about GO TO a praragraph defined in a "
+"different section"
 msgstr ""
 
 #: cobc/warning.def:124
-msgid "  -Wsuspicious-perform-thru\twarn if PERFORM THRU references procedures not in ascending order or multiple sections"
+msgid ""
+"  -Wsuspicious-perform-thru\twarn if PERFORM THRU references procedures not "
+"in ascending order or multiple sections"
 msgstr ""
 
 #: cobc/warning.def:127
@@ -6346,7 +6247,9 @@ msgid "  -Wno-others           do not warn about different issues"
 msgstr ""
 
 #: cobc/warning.def:136
-msgid "  -Wno-unsupported      do not warn if runtime does not support a feature used"
+msgid ""
+"  -Wno-unsupported      do not warn if runtime does not support a feature "
+"used"
 msgstr ""
 
 #: libcob/call.c:98
@@ -6360,14 +6263,14 @@ msgid "preloading from existing path '%s' failed; %s"
 msgstr ""
 
 #: libcob/call.c:817
-#, fuzzy, c-format
+#, c-format
 msgid "%s: PROGRAM name exceeds %d characters"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: libcob/call.c:818
-#, fuzzy, c-format
+#, c-format
 msgid "%s: FUNCTION name exceeds %d characters"
-msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
+msgstr ""
 
 #: libcob/call.c:945 libcob/call.c:978
 #, c-format
@@ -6375,14 +6278,13 @@ msgid "loading from existing path '%s' failed; %s"
 msgstr ""
 
 #: libcob/call.c:1049
-#, fuzzy
 msgid "indeterminable error in resolve of COBOL CALL"
-msgstr "±ÊÂ³¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
+msgstr ""
 
 #: libcob/call.c:1145
-#, fuzzy, c-format
+#, c-format
 msgid "user-defined FUNCTION '%s' not found"
-msgstr "'%s' ¤Î³«»Ï°ÌÃÖ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/call.c:1247 libcob/call.c:1328 libcob/call.c:1448 libcob/call.c:1475
 #, c-format
@@ -6390,9 +6292,9 @@ msgid "NULL parameter passed to '%s'"
 msgstr ""
 
 #: libcob/call.c:1332
-#, fuzzy, c-format
+#, c-format
 msgid "invalid number of arguments passed to '%s'"
-msgstr "WHEN ¶ç¤Î°ú¿ô¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: libcob/call.c:1452
 msgid "multiple call to 'cob_setjmp'"
@@ -6408,9 +6310,8 @@ msgid "preloading of '%s' failed"
 msgstr ""
 
 #: libcob/call.c:1706 libcob/call.c:1733 libcob/common.c:8965
-#, fuzzy
 msgid "cob_init() has not been called"
-msgstr "cob_resolve() ¤ÎÁ°¤Ë cob_init() ¤ò¸Æ¤Ð¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/call.c:1712
 #, c-format
@@ -6427,9 +6328,8 @@ msgid "NULL field"
 msgstr ""
 
 #: libcob/call.c:2053
-#, fuzzy
 msgid "field not allocated"
-msgstr "¥Õ¥¡¥¤¥ë¤¬³«¤¤¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/call.c:2119
 #, c-format
@@ -6442,39 +6342,39 @@ msgid "attempt to over-write constant parameter %d with '%s'"
 msgstr ""
 
 #: libcob/cobgetopt.c:330
-#, fuzzy, c-format
+#, c-format
 msgid "%s: option '%s%s' is ambiguous"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/cobgetopt.c:338
-#, fuzzy, c-format
+#, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/cobgetopt.c:371
-#, fuzzy, c-format
+#, c-format
 msgid "%s: unrecognized option '%s%s'"
-msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
+msgstr ""
 
 #: libcob/cobgetopt.c:400
-#, fuzzy, c-format
+#, c-format
 msgid "%s: option '%s%s' doesn't allow an argument"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/cobgetopt.c:418
-#, fuzzy, c-format
+#, c-format
 msgid "%s: option '%s%s' requires an argument"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/cobgetopt.c:689
-#, fuzzy, c-format
+#, c-format
 msgid "%s: invalid option -- '%c'"
-msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
+msgstr ""
 
 #: libcob/cobgetopt.c:707 libcob/cobgetopt.c:754
-#, fuzzy, c-format
+#, c-format
 msgid "%s: option requires an argument -- '%c'"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:1074
 #, c-format
@@ -6498,9 +6398,8 @@ msgid "quit"
 msgstr ""
 
 #: libcob/common.c:1318
-#, fuzzy
 msgid "termination"
-msgstr "`%s' ¤¬ºÆÄêµÁ¤µ¤ì¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:1322
 msgid "emt termination"
@@ -6572,9 +6471,9 @@ msgid "%s has version %s.%d"
 msgstr ""
 
 #: libcob/common.c:3454
-#, fuzzy, c-format
+#, c-format
 msgid "CALL to %s requires %d arguments"
-msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:4141
 #, c-format
@@ -6608,24 +6507,24 @@ msgid "LINKAGE item %s (size %lu) too small in the caller (size %lu)"
 msgstr ""
 
 #: libcob/common.c:4378
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' (Type: %s) not numeric: '%s'"
-msgstr "`%s' ¤Ï¿ô»ú¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó: `%s'"
+msgstr ""
 
 #: libcob/common.c:4403
-#, fuzzy, c-format
+#, c-format
 msgid "OCCURS DEPENDING ON '%s' out of bounds: %d"
-msgstr "OCCURS DEPENDING ON `%s' ¤¬ÈÏ°Ï¤ò±Û¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4406 libcob/common.c:4444
-#, fuzzy, c-format
+#, c-format
 msgid "maximum subscript for '%s': %d"
-msgstr "'%s' ¤ÎÅº»ú¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4408
-#, fuzzy, c-format
+#, c-format
 msgid "minimum subscript for '%s': %d"
-msgstr "'%s' ¤ÎÅº»ú¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4441
 #, c-format
@@ -6633,29 +6532,30 @@ msgid "current maximum subscript for '%s': %d"
 msgstr ""
 
 #: libcob/common.c:4465
-#, fuzzy, c-format
+#, c-format
 msgid "offset of '%s' out of bounds: %d, maximum: %d"
-msgstr "'%s' ¤Î³«»Ï°ÌÃÖ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4480
-#, fuzzy, c-format
+#, c-format
 msgid "length of '%s' out of bounds: %d, maximum: %d"
-msgstr "'%s' ¤ÎÄ¹¤µ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4491
-#, fuzzy, c-format
+#, c-format
 msgid "length of '%s' out of bounds: %d, starting at: %d, maximum: %d"
-msgstr "'%s' ¤ÎÄ¹¤µ¤¬ÈÏ°Ï¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹: %d"
+msgstr ""
 
 #: libcob/common.c:4579 libcob/common.c:4584
 #, c-format
-msgid "EXTERNAL item '%s' previously allocated with size %d, requested size is %d"
+msgid ""
+"EXTERNAL item '%s' previously allocated with size %d, requested size is %d"
 msgstr ""
 
 #: libcob/common.c:4961 libcob/common.c:5201
-#, fuzzy, c-format
+#, c-format
 msgid "COB_CURRENT_DATE '%s' is invalid"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:6321 libcob/common.c:6324
 msgid "Program abandoned at user request"
@@ -6672,9 +6572,9 @@ msgid "error '%s' during CBL_GC_FORK"
 msgstr ""
 
 #: libcob/common.c:7003 libcob/common.c:7100
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not supported on this platform"
-msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:7029
 #, c-format
@@ -6731,9 +6631,9 @@ msgid "WARNING - '%s' without a value - ignored!"
 msgstr ""
 
 #: libcob/common.c:8370
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' without a value!"
-msgstr "`%s' ¤Ï¿ôÃÍ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:8397
 #, c-format
@@ -6765,9 +6665,8 @@ msgid "unable to allocate memory"
 msgstr ""
 
 #: libcob/common.c:8993
-#, fuzzy
 msgid "invalid entry into module"
-msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9000
 #, c-format
@@ -6780,99 +6679,84 @@ msgid "invalid recursive COBOL CALL to '%s'"
 msgstr ""
 
 #: libcob/common.c:9020
-#, fuzzy
 msgid "end of file"
-msgstr "¥Õ¥¡¥¤¥ë¤Î½ª¤ï¤ê¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9023
-#, fuzzy
 msgid "key out of range"
-msgstr "¥­¡¼¤ÎÈÏ°Ï¤¬ÉÔÅö¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9026
-#, fuzzy
 msgid "key order not ascending"
-msgstr "¥­¡¼¤¬¾º½ç¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9029
-#, fuzzy
 msgid "record key already exists"
-msgstr "¥ì¥³¡¼¥É¥­¡¼¤¬´û¤ËÂ¸ºß¤·¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:9032
-#, fuzzy
 msgid "record key does not exist"
-msgstr "¥ì¥³¡¼¥É¥­¡¼¤¬Â¸ºß¤·¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9035
-#, fuzzy
 msgid "permanent file error"
-msgstr "±ÊÂ³¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9038
-#, fuzzy
 msgid "inconsistent file name"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9041
-#, fuzzy
 msgid "file does not exist"
-msgstr "¥Õ¥¡¥¤¥ë¤¬Â¸ºß¤·¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9044
-#, fuzzy
 msgid "permission denied"
-msgstr "ÍøÍÑµö²Ä¤¬¤¢¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9047
 msgid "mismatch of fixed file attributes"
 msgstr ""
 
 #: libcob/common.c:9050
-#, fuzzy
 msgid "file already open"
-msgstr "¥Õ¥¡¥¤¥ë¤Ï´û¤Ë³«¤¤¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:9053
-#, fuzzy
 msgid "file not open"
-msgstr "¥Õ¥¡¥¤¥ë¤¬³«¤¤¤Æ¤¤¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9056
 msgid "READ must be executed first"
-msgstr "READ ¤òÀè¤Ë¼Â¹Ô¤·¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9059
-#, fuzzy
 msgid "record overflow"
-msgstr "¥ì¥³¡¼¥É¤ÎÎÎ°è¤òÄ¶¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: libcob/common.c:9062
 msgid "READ after unsuccessful READ/START"
 msgstr ""
 
 #: libcob/common.c:9065
-#, fuzzy
 msgid "READ/START not allowed, file not open for input"
-msgstr "READ¡¢START ¤Ïµö²Ä¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9068
 msgid "WRITE not allowed, file not open for output"
 msgstr ""
 
 #: libcob/common.c:9071
-#, fuzzy
 msgid "DELETE/REWRITE not allowed, file not open for I-O"
-msgstr "DELETE¡¢REWRITE ¤Ïµö²Ä¤µ¤ì¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9074
 msgid "record locked by another file connector"
 msgstr ""
 
 #: libcob/common.c:9077
-#, fuzzy
 msgid "LINAGE values invalid"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/common.c:9080
 msgid "file sharing conflict"
@@ -6887,19 +6771,18 @@ msgid "runtime library is not configured for this operation"
 msgstr ""
 
 #: libcob/common.c:9092
-#, fuzzy
 msgid "unknown file error"
-msgstr "¸¶°øÉÔÌÀ¤Î¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9099
-#, fuzzy, c-format
+#, c-format
 msgid "%s (status = %02d) for file %s"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9102
-#, fuzzy, c-format
+#, c-format
 msgid "%s (status = %02d) for file %s on %s"
-msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9109
 msgid "attempt to use non-implemented function"
@@ -6953,9 +6836,8 @@ msgid "CALL configuration"
 msgstr ""
 
 #: libcob/common.c:9773
-#, fuzzy
 msgid "File I/O configuration"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9774
 msgid "Screen I/O configuration"
@@ -6970,9 +6852,8 @@ msgid "System configuration"
 msgstr ""
 
 #: libcob/common.c:9780
-#, fuzzy
 msgid "runtime configuration"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: libcob/common.c:9782
 msgid "via"
@@ -7024,9 +6905,9 @@ msgstr ""
 #: libcob/fileio.c:784 libcob/fileio.c:1664 libcob/fileio.c:1926
 #: libcob/fileio.c:3938 libcob/fileio.c:4522 libcob/fileio.c:10049
 #: libcob/fileio.c:10077 libcob/numeric.c:1915
-#, fuzzy, c-format
+#, c-format
 msgid "invalid internal call of %s"
-msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
+msgstr ""
 
 #: libcob/fileio.c:3486
 #, c-format
@@ -7091,9 +6972,9 @@ msgid "ERROR: EXTFH called with FCD version %d"
 msgstr ""
 
 #: libcob/fileio.c:10310
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: EXTFH called with wrong file organization %d"
-msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
+msgstr ""
 
 #: libcob/fileio.c:10317
 #, c-format
@@ -7190,7 +7071,9 @@ msgid "  -h, --help                      display this help and exit"
 msgstr ""
 
 #: bin/cobcrun.c:127
-msgid "  -V, --version                   display version information for cobcrun + runtime and exit"
+msgid ""
+"  -V, --version                   display version information for cobcrun + "
+"runtime and exit"
 msgstr ""
 
 #: bin/cobcrun.c:128
@@ -7198,7 +7081,9 @@ msgid "  -dumpversion                    display runtime version and exit"
 msgstr ""
 
 #: bin/cobcrun.c:129
-msgid "  -i, --info                      display runtime information (build/environment)"
+msgid ""
+"  -i, --info                      display runtime information (build/"
+"environment)"
 msgstr ""
 
 #: bin/cobcrun.c:130
@@ -7221,22 +7106,24 @@ msgstr ""
 
 #: bin/cobcrun.c:137
 msgid ""
-"  -M <module>, --module=<module>  set entry point module name and/or load path\n"
-"                                  where -M module prepends any directory to the\n"
+"  -M <module>, --module=<module>  set entry point module name and/or load "
+"path\n"
+"                                  where -M module prepends any directory to "
+"the\n"
 "                                  dynamic link loader library search path\n"
-"                                  and any basename to the module preload list\n"
+"                                  and any basename to the module preload "
+"list\n"
 "                                  (COB_LIBRARY_PATH and/or COB_PRELOAD)"
 msgstr ""
 
 #: bin/cobcrun.c:286
-#, fuzzy
 msgid "invalid configuration file name"
-msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
+msgstr ""
 
 #: bin/cobcrun.c:353
-#, fuzzy, c-format
+#, c-format
 msgid "invalid module argument '%s'"
-msgstr "ÉÔÅö¤ÊÆþÎÏ¥¹¥È¥ê¡¼¥à¤Ç¤¹"
+msgstr ""
 
 #: bin/cobcrun.c:408
 #, c-format
@@ -7247,617 +7134,3 @@ msgstr ""
 #, c-format
 msgid "Try '%s --help' for more information."
 msgstr ""
-
-#, fuzzy, c-format
-#~ msgid "%s: %d: invalid cast from '%s' type %s to type %s"
-#~ msgstr "%s: Àá `%s':\n"
-
-#, fuzzy, c-format
-#~ msgid "unknown name error '%s'%s"
-#~ msgstr "¸¶°øÉÔÌÀ¤Î¥Õ¥¡¥¤¥ë¥¨¥é¡¼¤Ç¤¹"
-
-#, fuzzy, c-format
-#~ msgid "invalid parameter -std=%s"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy, c-format
-#~ msgid "Invalid type for '%s'"
-#~ msgstr "%s: Àá `%s':\n"
-
-#, fuzzy, c-format
-#~ msgid "invalid type for '%s'"
-#~ msgstr "%s: Àá `%s':\n"
-
-#, fuzzy, c-format
-#~ msgid "constant item '%s' cannot have a %s clause"
-#~ msgstr "¥°¥ë¡¼¥×¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy, c-format
-#~ msgid "level %02d item '%s' cannot have a %s clause"
-#~ msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ï %s ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "only level 88 items may have multiple values"
-#~ msgstr "Ê£¿ô¤ÎÃÍ¤Ï¥ì¥Ù¥ë 88 ¹àÌÜ¤Î¤ß¤Ëµö¤µ¤ì¤Þ¤¹"
-
-#, fuzzy, c-format
-#~ msgid "unexpected USAGE: %d"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "88-level cannot be used here"
-#~ msgstr "`%s' ¤ÏÅº»úÉÕ¤±½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "REDEFINES clause should follow entry-name"
-#~ msgstr "REDEFINES ¶ç¤Ï¹àÌÜÌ¾¤ÎÄ¾¸å¤Ë¤Ê¤±¤ì¤Ð¤Ê¤ê¤Þ¤»¤ó"
-
-#, fuzzy, c-format
-#~ msgid "%s is not implemented"
-#~ msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "invalid target for DEBUGGING ALL"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "non-negative integer value expected"
-#~ msgstr "¿ôÃÍ¤¬É¬Í×¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "invalid CLASS value"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "PROCESS statement ignored"
-#~ msgstr "PROCESS Ê¸¤ÏÌµ»ë¤µ¤ì¤Þ¤¹"
-
-#, fuzzy, c-format
-#~ msgid "FUNCTION %s has invalid/not supported arguments - Tag %d"
-#~ msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "invalid literal cast"
-#~ msgstr "ÉÔÅö¤Ê H Äê¿ô¤Ç¤¹: %s"
-
-#, fuzzy, c-format
-#~ msgid "'%s' is not a numeric literal"
-#~ msgstr "`%s' ¤Ï¿ôÃÍ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
-
-#, fuzzy, c-format
-#~ msgid "'%s' is not unsigned"
-#~ msgstr "%s ¤ÏÌ¤ÄêµÁ¤Ç¤¹"
-
-#, fuzzy, c-format
-#~ msgid "file '%s': record size (IDX) %d exceeds maximum allowed (%d)"
-#~ msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
-
-#, fuzzy, c-format
-#~ msgid "file '%s': record size %d exceeds maximum allowed (%d)"
-#~ msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "invalid use of 88 level item"
-#~ msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "invalid use of HANDLE item"
-#~ msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
-
-#, fuzzy, c-format
-#~ msgid "'%s' is not a numeric value"
-#~ msgstr "`%s' ¤Ï¿ôÃÍ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
-
-#, fuzzy, c-format
-#~ msgid "'%s' is not an integer value"
-#~ msgstr "`%s' ¤ÏÀ°¿ô¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Variable length item not allowed here"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy, c-format
-#~ msgid "'%s' is not an alphabet name"
-#~ msgstr "`%s' ¤Ï¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "invalid destination for MOVE"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "invalid SORT filename"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "invalid SORT USING parameter"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "invalid SORT GIVING parameter"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "warn incompatible redefinition of data items"
-#~ msgstr "¥Ç¡¼¥¿¹àÌÜ¤ÎºÆÄêµÁ¤ò·Ù¹ð¤¹¤ë"
-
-#, fuzzy
-#~ msgid "warn type mismatch strictly"
-#~ msgstr "¥¿¥¤¥×¤ÎÉÔÅ¬¹ç¤ò¸·Ì©¤Ë·Ù¹ð¤¹¤ë"
-
-#, fuzzy
-#~ msgid "warn implicitly defined data items"
-#~ msgstr "¥Ç¡¼¥¿¹àÌÜ¤ÎºÆÄêµÁ¤ò·Ù¹ð¤¹¤ë"
-
-#, fuzzy
-#~ msgid "warn unreachable statements"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "cannot find module"
-#~ msgstr "¥â¥¸¥å¡¼¥ë¤¬¸«ÉÕ¤«¤ê¤Þ¤»¤ó `%s'"
-
-#, fuzzy
-#~ msgid "cannot find entry point"
-#~ msgstr "¥â¥¸¥å¡¼¥ë¤¬¸«ÉÕ¤«¤ê¤Þ¤»¤ó `%s'"
-
-#, fuzzy, c-format
-#~ msgid "%s: option '--%s' doesn't allow an argument"
-#~ msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
-
-#, fuzzy, c-format
-#~ msgid "%s: option '--%s' requires an argument"
-#~ msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
-
-#, fuzzy, c-format
-#~ msgid "%s: unrecognized option '--%s'"
-#~ msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
-
-#, fuzzy, c-format
-#~ msgid "%s: option '-W %s' doesn't allow an argument"
-#~ msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
-
-#, fuzzy
-#~ msgid "invalid option -std=%s"
-#~ msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
-
-#, fuzzy
-#~ msgid "unexpected constant"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "'%s' cannot be set via command line"
-#~ msgstr "`%s' ¤Ï²ÄÊÑÄ¹¤Ë½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "entries under REDEFINES cannot have a VALUE clause"
-#~ msgstr "REDEFINES ¤Ë´Þ¤Þ¤ì¤ë¹àÌÜ¤Ï VALUE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "unexpected usage %d"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "unexpected tallying phrase"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "duplicate define"
-#~ msgstr "ÉÔÅö¤Ê¥ì¥Ù¥ëÈÖ¹æ¤Ç¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "the targets of SET must be either indexes or pointers"
-#~ msgstr "SET ½ÐÍè¤ë¤Î¤Ï INDEXED ¤« POINTER ¤À¤±¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "the address of '%s' cannot be changed"
-#~ msgstr "`%s' ¤Î¥¢¥É¥ì¥¹¤ÏÊÑ¹¹¤Ç¤­¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "warn inconsistent constant"
-#~ msgstr "ÉÔÅ¬ÀÚ¤ÊÄê¿ô¤ò·Ù¹ð¤¹¤ë"
-
-#, fuzzy
-#~ msgid "invalid currency sign '%s'"
-#~ msgstr "ÉÔÅö¤ÊÄÌ²ßµ­¹æ¤Ç¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "invalid output device"
-#~ msgstr "ÉÔÅö¤ÊÆþÎÏ¥¹¥È¥ê¡¼¥à¤Ç¤¹"
-
-#~ msgid "defined here"
-#~ msgstr "¤Ï¤³¤³¤ÇÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "Level number of REDEFINES entry cannot be 66 or 88"
-#~ msgstr "REDEFINES ¶ç¤Î¹àÌÜ¤Ï¥ì¥Ù¥ëÈÖ¹æ 66 ¤Þ¤¿¤Ï 88 ¤Ç¤¢¤Ã¤Æ¤Ï¤Ê¤ê¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Invalid special names clause"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid SYMBOLIC clause"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Alphabet-name is expected '%s'"
-#~ msgstr "¥¢¥ë¥Õ¥¡¥Ù¥Ã¥ÈÌ¾¤¬É¬Í×¤Ç¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "Invalid PAGE clause"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid SYMBOLIC integer"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "<Unexpected tree tag %d>"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Unexpected cast type -> %d"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid literal cast - Aborting"
-#~ msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
-
-#, fuzzy
-#~ msgid "Invalid picture string - '%s'"
-#~ msgstr "ÉÔÅö¤Ê PICTURE ÄêµÁ¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Record size too small '%s' (%d)"
-#~ msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ã»¤«²á¤®¤Þ¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "Record size too large '%s' (%d)"
-#~ msgstr "¥ì¥³¡¼¥ÉÄ¹¤¬Ä¹²á¤®¤Þ¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "Invalid value in AT clause"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Data name expected before CHARACTERS"
-#~ msgstr "CHARACTERS ¤ÎÁ°¤Ë¥Ç¡¼¥¿Ì¾¤¬É¬Í×¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Data name expected before LEADING"
-#~ msgstr "LEADING ¤ÎÁ°¤Ë¥Ç¡¼¥¿Ì¾¤¬É¬Í×¤Ç¤¹<"
-
-#, fuzzy
-#~ msgid "Data name expected before TRAILING"
-#~ msgstr "LEADING ¤ÎÁ°¤Ë¥Ç¡¼¥¿Ì¾¤¬É¬Í×¤Ç¤¹<"
-
-#, fuzzy
-#~ msgid "Invalid VALUE clause - literal exceeds data size"
-#~ msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
-
-#, fuzzy
-#~ msgid "Failed to READ"
-#~ msgstr "ÆÉ¤ß¹þ¤ß¤Ë¼ºÇÔ¤·¤Þ¤·¤¿"
-
-#~ msgid "WRITE not allowed"
-#~ msgstr "WRITE ¤Ïµö²Ä¤µ¤ì¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Invalid tab-width value - %d"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid continuation: no literal/word needs to be continued"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "%s: option `%s' requires an argument"
-#~ msgstr "`%s' ¤Ï %d ¤Ä¤ÎÅº»ú¤òÉ¬Í×¤È¤·¤Þ¤¹"
-
-#, fuzzy
-#~ msgid "FUNCTION '%s' does not have an offset time"
-#~ msgstr "`%s' ¤ÏÉôÊ¬»²¾È¤Ç¤­¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Numeric literal exceeds limit - Aborting"
-#~ msgstr "ÃÍ¤ÎÂç¤­¤µ¤¬¹àÌÜ¤ÎÂç¤­¤µ¤ò±Û¤¨¤Æ¤¤¤Þ¤¹"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE DOUBLE"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT EXTENDED"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-BINARY-7"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-BINARY-16"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-BINARY-34"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-DECIMAL-16"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-DECIMAL-34"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "Invalid SOURCEFORMAT directive"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid IF/ELIF directive"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid line"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "ALTERNATE clause invalid for this file type"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "ORGANIZATION clause invalid"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Invalid target for INSPECT"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "FUNCTION-ID is not yet implemented"
-#~ msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "REPORT WRITER not implemented"
-#~ msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "EXTERNAL not allowed here"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "EXTERNAL only allowed at 01/77 level"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "GLOBAL only allowed at 01/77 level"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "GLOBAL not allowed here"
-#~ msgstr "`%s' ¤Ï½¤¾þ½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "REPORT SECTION not implemented"
-#~ msgstr "`%s' ¤Ï¼ÂÁõ¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Invalid option"
-#~ msgstr "ÉÔÅö¤Ê¥ª¥×¥·¥ç¥ó¤Ç¤¹ -std=%s\n"
-
-#, fuzzy
-#~ msgid "Invalid directive comparison"
-#~ msgstr "ÉÔÅö¤Ê PICTURE ÄêµÁ¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "'%s' defined here as USAGE FLOAT-DECIMAL-7"
-#~ msgstr "`%s' ¤Ï¤³¤³¤Ç PIC %s ¤È¤·¤ÆÄêµÁ¤µ¤ì¤Þ¤·¤¿"
-
-#, fuzzy
-#~ msgid "Invalid -MT parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -MF parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Unexepected tree tag %d"
-#~ msgstr "ÉÔÅö¤Ê¿ô»úÄê¿ô¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -conf parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -I parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -L parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -l parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid --ext parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -K parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -k parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -fstack-size parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -fif-cutoff parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -fsign parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -ffold-copy parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -ffold-call parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid -fdefaultbyte parameter\n"
-#~ msgstr "ÉÔÅö¤Ê MOVE Ê¸¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "%s:%d: Invalid line\n"
-#~ msgstr "ÉÔÅö¤Ê VALUE ¶ç¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Invalid WHEN expression"
-#~ msgstr "ÉÔÅö¤Ê¼°¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Error: Invalid fold-copy combination\n"
-#~ msgstr "ÉÔÅö¤Ê¹ÔÏ¢·ë¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Value required for constant item '%s'"
-#~ msgstr "%s ¶ç¤¬¥Õ¥¡¥¤¥ë `%s' ¤ËÉ¬Í×¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "Undeclared key '%s'"
-#~ msgstr "`%s' ¤Ï¥­¡¼Àë¸À¤µ¤ì¤Æ¤¤¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Switch-name is expected '%s'"
-#~ msgstr "¥¹¥¤¥Ã¥ÁÌ¾¤¬É¬Í×¤Ç¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "Level %02d item '%s' cannot have other than %s clause"
-#~ msgstr "¥ì¥Ù¥ë %02d ¹àÌÜ `%s' ¤Ï %s ¶ç°Ê³°¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid ""
-#~ "Options:\n"
-#~ "  --help                Display this message\n"
-#~ "  --version, -V         Display compiler version\n"
-#~ "  -v                    Display the programs invoked by the compiler\n"
-#~ "  -x                    Build an executable program\n"
-#~ "  -m                    Build a dynamically loadable module (default)\n"
-#~ "  -std=<dialect>        Compile for a specific dialect :\n"
-#~ "                          cobol2002   Cobol 2002\n"
-#~ "                          cobol85     Cobol 85\n"
-#~ "                          ibm         IBM Compatible\n"
-#~ "                          mvs         MVS Compatible\n"
-#~ "                          bs2000      BS2000 Compatible\n"
-#~ "                          mf          Micro Focus Compatible\n"
-#~ "                          default     When not specified\n"
-#~ "                        See config/default.conf and config/*.conf\n"
-#~ "  -free                 Use free source format\n"
-#~ "  -fixed                Use fixed source format (default)\n"
-#~ "  -O, -O2, -Os          Enable optimization\n"
-#~ "  -g                    Produce debugging information in the output\n"
-#~ "  -debug                Enable all run-time error checking\n"
-#~ "  -o <file>             Place the output into <file>\n"
-#~ "  -b                    Combine all input files into a single\n"
-#~ "                        dynamically loadable module\n"
-#~ "  -E                    Preprocess only; do not compile, assemble or link\n"
-#~ "  -C                    Translation only; convert COBOL to C\n"
-#~ "  -S                    Compile only; output assembly file\n"
-#~ "  -c                    Compile and assemble, but do not link\n"
-#~ "  -t <file>             Generate and place a program listing into <file>\n"
-#~ "  -I <directory>        Add <directory> to copy/include search path\n"
-#~ "  -L <directory>        Add <directory> to library search path\n"
-#~ "  -l <lib>              Link the library <lib>\n"
-#~ "  -D <define>           Pass <define> to the C compiler\n"
-#~ "  -conf=<file>          User defined dialect configuration - See -std=\n"
-#~ "  --list-reserved       Display all reserved words\n"
-#~ "  --list-intrinsics     Display intrinsic functions\n"
-#~ "  -save-temps(=<dir>)   Save intermediate files (default current directory)\n"
-#~ "  -MT <target>          Set target file used in dependency list\n"
-#~ "  -MF <file>            Place dependency list into <file>\n"
-#~ "  -ext <extension>      Add default file extension\n"
-#~ "\n"
-#~ "  -Wall                 Enable all warnings"
-#~ msgstr ""
-#~ "°ìÈÌÅª¤Ê¥ª¥×¥·¥ç¥ó:\n"
-#~ "  --help                ¤³¤Î¥á¥Ã¥»¡¼¥¸¤òÉ½¼¨\n"
-#~ "  --version             ¥³¥ó¥Ñ¥¤¥é¤Î¥Ð¡¼¥¸¥ç¥ó¤òÉ½¼¨\n"
-#~ "  --verbose, -v         ¥³¥ó¥Ñ¥¤¥é¤«¤é¸Æ¤Ð¤ì¤ë¥×¥í¥°¥é¥à¤òÉ½¼¨¤¹¤ë\n"
-#~ "  --list-reserved       Í½Ìó¸ì¤Î°ìÍ÷¤òÉ½¼¨¤¹¤ë\n"
-#~ "  -save-temps           Ãæ´Ö¥Õ¥¡¥¤¥ë¤òºï½ü¤·¤Ê¤¤\n"
-#~ "  -E                    Á°½èÍý¤Î¤ß¡£¥³¥ó¥Ñ¥¤¥ë¡¢¥¢¥»¥ó¥Ö¥ë¡¢¥ê¥ó¥¯¤ò¤·¤Ê¤¤\n"
-#~ "  -C                    ËÝÌõ¤Î¤ß¡£COBOL ¤ò C ¤ËÊÑ´¹¤¹¤ë\n"
-#~ "  -S                    ¥³¥ó¥Ñ¥¤¥ë¤Î¤ß¡£¥¢¥»¥ó¥Ö¥ê¥Õ¥¡¥¤¥ë¤ò½ÐÎÏ¤¹¤ë\n"
-#~ "  -c                    ¥³¥ó¥Ñ¥¤¥ë¤È¥¢¥»¥ó¥Ö¥ë¡£¥ê¥ó¥¯¤ò¤·¤Ê¤¤\n"
-#~ "  -m                    Æ°Åª¥ê¥ó¥¯²ÄÇ½¤Ê¥â¥¸¥å¡¼¥ë¤òÀ¸À®¤¹¤ë\n"
-#~ "  -O, -O2               ºÇÅ¬²½¤òÍ­¸ú¤Ë¤¹¤ë\n"
-#~ "  -g                    ¥Ç¥Ð¥Ã¥°¾ðÊó¤ò½ÐÎÏ¤Ë´Þ¤á¤ë\n"
-#~ "  -debug                ¼Â¹Ô»þ¤Î¥¨¥é¡¼¥Á¥§¥Ã¥¯¤òÁ´¤ÆÍ­¸ú¤Ë¤¹¤ë\n"
-#~ "  -o <file>             ½ÐÎÏ¤ò <file> ¤ËÊÝÂ¸¤¹¤ë\n"
-#~ "  -t <file>             ¥ê¥¹¥Æ¥£¥ó¥°¥Õ¥¡¥¤¥ë¤ò½ÐÎÏ¤¹¤ë\n"
-#~ "  -I <directory>        ¥³¥Ô¡¼¥Õ¥¡¥¤¥ë¤ò <directory> ¤«¤éÃµ¤¹\n"
-#~ "  -L <directory>        ¥ê¥ó¥¯¥Õ¥¡¥¤¥ë¤ò <directory> ¤«¤éÃµ¤¹\n"
-#~ "  -l <lib>              ¥é¥¤¥Ö¥é¥ê <lib> ¤ò¥ê¥ó¥¯¤¹¤ë\n"
-#~ "  -MT <target>          °ÍÂ¸¥ê¥¹¥È¤ÎÂÐ¾Ý¥Õ¥¡¥¤¥ë¤ò»ØÄê¤¹¤ë\n"
-#~ "  -MF <file>            °ÍÂ¸¥ê¥¹¥È¤ò <file> ¤ËÊÝÂ¸¤¹¤ë\n"
-#~ "  -free                 ¥½¡¼¥¹¥³¡¼¥É¤Î½ñ¼°¤ò¼«Í³·Á¼°¤Ë¤¹¤ë\n"
-#~ "  -fixed                ¥½¡¼¥¹¥³¡¼¥É¤Î½ñ¼°¤ò¸ÇÄê·Á¼°¤Ë¤¹¤ë\n"
-#~ "  -ext <extension>      ¥Õ¥¡¥¤¥ë¤Î¥Ç¥Õ¥©¥ë¥È³ÈÄ¥»Ò¤òÄÉ²Ã¤¹¤ë\n"
-#~ "\n"
-#~ "  -Wall                 Á´¤Æ¤Î¥ï¡¼¥Ë¥ó¥°¤òÍ­¸ú¤Ë¤¹¤ë"
-
-#, fuzzy
-#~ msgid "Wrong number of data items"
-#~ msgstr "¥Ç¡¼¥¿¹àÌÜ¤Î¿ô¤¬ÉÔÅö¤Ç¤¹"
-
-#, fuzzy
-#~ msgid "'%s' not numeric item"
-#~ msgstr "`%s' ¤Ï¿ô»ú¹àÌÜ¤Ç¤Ï¤¢¤ê¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Invalid color '%d'"
-#~ msgstr "ÉÔÅö¤Ê¿§¤Ç¤¹ `%d'"
-
-#~ msgid "Include trace code in the output"
-#~ msgstr "¥È¥ì¡¼¥¹¤ò½ÐÎÏ¤Ë´Þ¤á¤ë"
-
-#~ msgid "Include source location in the output"
-#~ msgstr "¥½¡¼¥¹¤Î°ÌÃÖ¤ò½ÐÎÏ¤Ë´Þ¤á¤ë"
-
-#~ msgid "Include line directive in the output"
-#~ msgstr "¹Ô¾ðÊó¤ò½ÐÎÏ¤Ë´Þ¤á¤ë"
-
-#, fuzzy
-#~ msgid "Warning: cob_init expected in the main program\n"
-#~ msgstr "warning: ¥á¥¤¥ó¥×¥í¥°¥é¥à¤Ç cob_init ¸Æ¤Ð¤ì¤Æ¤¤¤Þ¤»¤ó\n"
-
-#, fuzzy
-#~ msgid "Invalid display sign '%d'"
-#~ msgstr "ÉÔÅö¤ÊÄÌ²ßµ­¹æ¤Ç¤¹ `%s'"
-
-#, fuzzy
-#~ msgid "78 level can not have a PICTURE clause - '%s'"
-#~ msgstr "`%s' ¤Ï PICTURE ¶ç¤ò»ý¤Ä¤³¤È¤¬½ÐÍè¤Þ¤»¤ó"
-
-#, fuzzy
-#~ msgid "Include the main function in the output (deprecated, use -x)"
-#~ msgstr "main ´Ø¿ô¤ò½ÐÎÏ¤Ë´Þ¤á¤ë"
-
-#, fuzzy
-#~ msgid "Inline runtime functions (deprecated)"
-#~ msgstr "°ìÈÌÅª¤Ê½èÍý¤Ç´Ø¿ô¤Î¥¤¥ó¥é¥¤¥ó²½¤ò¹Ô¤Ê¤¦"
